@@ -1,0 +1,1506 @@
+{
+  "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "parquet_sha": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "repo": "pydata/xarray",
+  "summary": {
+    "body_plain": {
+      "n": 22,
+      "hit1": 5,
+      "hit3": 8,
+      "hit5": 15,
+      "all3": 5,
+      "mrr": 0.3818
+    },
+    "body_symbols": {
+      "n": 22,
+      "hit1": 5,
+      "hit3": 9,
+      "hit5": 15,
+      "all3": 5,
+      "mrr": 0.3955
+    },
+    "title_plain": {
+      "n": 22,
+      "hit1": 10,
+      "hit3": 16,
+      "hit5": 18,
+      "all3": 12,
+      "mrr": 0.6179
+    },
+    "title_symbols": {
+      "n": 22,
+      "hit1": 10,
+      "hit3": 17,
+      "hit5": 18,
+      "all3": 13,
+      "mrr": 0.6207
+    },
+    "fusion": {
+      "n": 22,
+      "hit1": 10,
+      "hit3": 16,
+      "hit5": 19,
+      "all3": 13,
+      "mrr": 0.6181
+    }
+  },
+  "rows": [
+    {
+      "id": "pydata__xarray-2905",
+      "commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614",
+      "question_sha": "43d91bc62d9dacb63141ea4eed9fd89b4b5c9b838325455adb519929dae294b1",
+      "source_sha": "c1adea8c43e6c19bd0f42c9ef4e523ef395f643b4a3fe5c60fc12b809747de62",
+      "indexed": 79,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/variable.py"
+      ],
+      "body_symbols": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/dataset.py",
+          "xarray/backends/api.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/dataset.py",
+          "xarray/backends/api.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/core/indexing.py",
+          "xarray/core/utils.py",
+          "xarray/core/variable.py",
+          "xarray/coding/variables.py",
+          "xarray/backends/lru_cache.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/core/indexing.py",
+          "xarray/core/utils.py",
+          "xarray/coding/variables.py",
+          "xarray/core/variable.py",
+          "xarray/backends/lru_cache.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/variable.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/indexing.py",
+          "xarray/core/dataset.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-3095",
+      "commit": "1757dffac2fa493d7b9a074b84cf8c830a706688",
+      "question_sha": "dab0c7e19f57bc9e153d0efe421849911f9cf2cc209ec7a26ba6bc4ecaa3727b",
+      "source_sha": "2d8d4807fc502f656e9bc68391911c6cbca6385a8af748948f3dedc5b1b2143c",
+      "indexed": 72,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/indexing.py",
+        "xarray/core/variable.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/alignment.py",
+          "xarray/core/variable.py",
+          "xarray/core/groupby.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/alignment.py",
+          "xarray/core/groupby.py",
+          "xarray/core/combine.py",
+          "xarray/core/variable.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/coding/strings.py",
+          "xarray/core/variable.py",
+          "xarray/backends/zarr.py",
+          "xarray/core/dataset.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/coding/strings.py",
+          "xarray/core/variable.py",
+          "xarray/backends/zarr.py",
+          "xarray/core/groupby.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/core/groupby.py",
+          "xarray/core/alignment.py",
+          "xarray/backends/netcdf3.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-3151",
+      "commit": "118f4d996e7711c9aced916e6049af9f28d5ec66",
+      "question_sha": "3b4fa88aa7da4b4e35af3606bffc225655d017ab6e770156470ad478034839c6",
+      "source_sha": "9b7cc90131bd82d81cc62745c6c676a29881b82c9a3f6576e5256f4a28357983",
+      "indexed": 72,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/combine.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/combine.py",
+          "xarray/core/dataset.py",
+          "xarray/_version.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/combine.py",
+          "xarray/core/dataset.py",
+          "xarray/_version.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/combine.py",
+          "xarray/backends/api.py",
+          "xarray/core/merge.py",
+          "xarray/core/groupby.py",
+          "xarray/coding/cftimeindex.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/combine.py",
+          "xarray/backends/api.py",
+          "xarray/core/merge.py",
+          "xarray/coding/cftimeindex.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/combine.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/coding/cftimeindex.py",
+          "xarray/core/dataarray.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-3305",
+      "commit": "69c7e01e5167a3137c285cb50d1978252bb8bcbf",
+      "question_sha": "b977a6330a66d3f5e6a7748728116f20b8eaa93ccd656d4713b5d39efbaa3cb7",
+      "source_sha": "89a26ff4354129b8e95524fa6b191b0e85f64f42ef688916d598d626c917e6e8",
+      "indexed": 73,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataset.py",
+        "xarray/core/variable.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/_version.py",
+          "xarray/backends/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/_version.py",
+          "xarray/backends/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/core/groupby.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/options.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/groupby.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/options.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/common.py",
+          "xarray/core/computation.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-3677",
+      "commit": "ef6e6a7b86f8479b9a1fecf15ad5b88a2326b31e",
+      "question_sha": "549f14147499b3f5b4f0d1af5088e861dcfa78cb97e8d9dd57bb3cda71050a49",
+      "source_sha": "7335d69a4fd46f126664bc8b2897238430bff7caf1a19b7f70d839c2ec14e84b",
+      "indexed": 75,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataset.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/combine.py",
+          "xarray/core/alignment.py",
+          "xarray/core/indexing.py",
+          "xarray/core/computation.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/combine.py",
+          "xarray/core/alignment.py",
+          "xarray/core/indexing.py",
+          "xarray/core/computation.py"
+        ]
+      },
+      "fusion": {
+        "rank": 10,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/computation.py",
+          "xarray/core/combine.py",
+          "xarray/core/alignment.py",
+          "xarray/core/dataarray.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-3993",
+      "commit": "8cc34cb412ba89ebca12fc84f76a9e452628f1bc",
+      "question_sha": "8bb885b91ce177968c3853d9bcceab5e002e8acffb832d990be2931a9dbb14a5",
+      "source_sha": "4c4ed56596baaf9a71a69b931f21a63f9701c3390bf3edebe99d8938429d684c",
+      "indexed": 79,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/computation.py",
+          "xarray/core/missing.py",
+          "xarray/plot/utils.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/computation.py",
+          "xarray/core/missing.py",
+          "xarray/plot/utils.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/merge.py",
+          "xarray/core/computation.py",
+          "xarray/core/common.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/dataset.py",
+          "xarray/core/computation.py",
+          "xarray/core/common.py",
+          "xarray/core/parallel.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/computation.py",
+          "xarray/core/common.py",
+          "xarray/core/rolling.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4075",
+      "commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8",
+      "question_sha": "8441d910cdd9a197598924be60a7ff53f510c2de7ba32fc50af3815d73c5c3fd",
+      "source_sha": "e96481a430cc89bcfd81c575f47964a1b7e8effcb4f4f64c5c5ead0a38f529dd",
+      "indexed": 75,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/weighted.py"
+      ],
+      "body_symbols": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/weighted.py",
+          "xarray/core/common.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/rolling_exp.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/weighted.py",
+          "xarray/core/common.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/rolling_exp.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/common.py",
+          "xarray/core/weighted.py",
+          "xarray/backends/api.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4094",
+      "commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a",
+      "question_sha": "63fbfc94cf88a99f9012ba8341b14c52b17f847467390b42aa9c02b83dce1723",
+      "source_sha": "1c7db6d2510509cf471def1b661991c4b5b93a7d4786522e66f4b86617d44180",
+      "indexed": 76,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataarray.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/accessor_str.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py",
+          "xarray/coding/times.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/accessor_str.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py",
+          "xarray/coding/times.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/backends/api.py",
+          "xarray/core/missing.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4356",
+      "commit": "e05fddea852d08fc0845f954b79deb9e9f9ff883",
+      "question_sha": "47519bce34e19a11f0c0a0d042bffbf3f02fefc77d88c3a01586a529076ce3bb",
+      "source_sha": "33100c62a8a4d2ca1b5974c5a07cf7974bab434f544fe583d15d3722e381269e",
+      "indexed": 76,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/nanops.py"
+      ],
+      "body_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/nanops.py",
+          "xarray/core/duck_array_ops.py",
+          "xarray/core/rolling.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/duck_array_ops.py",
+          "xarray/core/nanops.py",
+          "xarray/core/rolling.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/nanops.py",
+          "xarray/core/rolling.py",
+          "xarray/core/ops.py",
+          "xarray/core/duck_array_ops.py",
+          "xarray/core/dask_array_ops.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/nanops.py",
+          "xarray/core/rolling.py",
+          "xarray/core/ops.py",
+          "xarray/core/duck_array_ops.py",
+          "xarray/core/dask_array_ops.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/nanops.py",
+          "xarray/core/rolling.py",
+          "xarray/core/duck_array_ops.py",
+          "xarray/core/ops.py",
+          "xarray/core/variable.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4629",
+      "commit": "a41edc7bf5302f2ea327943c0c48c532b12009bc",
+      "question_sha": "c8823d2f1489821fcba16947b18b100d3f9d2e749f6b1de151a817f1035dafd2",
+      "source_sha": "ad97204ac596dfae1cf74e6a7eedd959c74491520e69b0e94b1cd021aeec55a8",
+      "indexed": 78,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/merge.py"
+      ],
+      "body_symbols": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/combine.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/combine.py",
+          "xarray/core/computation.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/concat.py",
+          "xarray/core/combine.py",
+          "xarray/backends/api.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/merge.py",
+          "xarray/core/concat.py",
+          "xarray/core/combine.py",
+          "xarray/backends/api.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/core/combine.py",
+          "xarray/core/merge.py",
+          "xarray/core/dataset.py",
+          "xarray/core/concat.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4687",
+      "commit": "d3b6aa6d8b997df115a53c001d00222a0f92f63a",
+      "question_sha": "578824bd3b1416f57e5fc1811be942998d803cabd3c0d4ca88a53c2c48e44720",
+      "source_sha": "e338c2cc1b7ad9a4d46ae782416c9bf1fd2121ce4fe1e6d66e778cbf4e2ea4e1",
+      "indexed": 87,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/computation.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/computation.py",
+          "xarray/core/accessor_str.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/computation.py",
+          "xarray/core/accessor_str.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/parallel.py",
+          "xarray/core/resample_cftime.py",
+          "xarray/core/indexes.py",
+          "xarray/core/indexing.py",
+          "xarray/core/computation.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/parallel.py",
+          "xarray/core/resample_cftime.py",
+          "xarray/core/indexes.py",
+          "xarray/core/indexing.py",
+          "xarray/core/computation.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/computation.py",
+          "xarray/core/parallel.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4695",
+      "commit": "51ef2a66c4e0896eab7d2b03e3dfb3963e338e3c",
+      "question_sha": "06d65417a464aae6b1ff88a0ba1258ca83aeb0df3099eb0290daab76588e0eca",
+      "source_sha": "daef22deda0899bf431b8fc6d982082387a29251744312743f40d87d67341913",
+      "indexed": 78,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataarray.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/apiv2.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/apiv2.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/plot/facetgrid.py",
+          "xarray/core/dataset.py",
+          "xarray/coding/cftimeindex.py",
+          "xarray/core/indexing.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/plot/facetgrid.py",
+          "xarray/coding/cftimeindex.py",
+          "xarray/core/indexing.py",
+          "xarray/core/missing.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/missing.py",
+          "xarray/coding/cftimeindex.py",
+          "xarray/backends/api.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-4966",
+      "commit": "37522e991a32ee3c0ad1a5ff8afe8e3eb1885550",
+      "question_sha": "b6330f6ae7817a0d16436e3cf209016594ba3529dde3522d8cdc0c7605d9e009",
+      "source_sha": "a2c31076b8219b1ae2554843874d21bc29a5b04ec6c044a6d6927708fa5fd05f",
+      "indexed": 79,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/coding/variables.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/coding/variables.py",
+          "xarray/conventions.py",
+          "xarray/backends/api.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/coding/variables.py",
+          "xarray/conventions.py",
+          "xarray/backends/api.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/backends/pydap_.py",
+          "xarray/coding/variables.py",
+          "xarray/conventions.py",
+          "xarray/backends/apiv2.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/backends/pydap_.py",
+          "xarray/coding/variables.py",
+          "xarray/conventions.py",
+          "xarray/backends/apiv2.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/coding/variables.py",
+          "xarray/conventions.py",
+          "xarray/backends/netCDF4_.py",
+          "xarray/backends/apiv2.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6461",
+      "commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d",
+      "question_sha": "a94d277963194be015a50158258dddc51783e890c10b5b68e6beabff089c53f7",
+      "source_sha": "8d7d2250d283dcb7d8d458a1a6a3eba93ebe94175d1f26cb96044c545e223c7f",
+      "indexed": 87,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/computation.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/computation.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py",
+          "xarray/core/ops.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/computation.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py",
+          "xarray/core/ops.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/computation.py",
+          "xarray/core/variable.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6599",
+      "commit": "6bb2b855498b5c68d7cca8cceb710365d58e6048",
+      "question_sha": "5c6efa857f0eb02b9fa0e4ace8e873cf8811fd50716b4bd49085eafbd5619710",
+      "source_sha": "6d465e1faa4635b1cac98fce5d6f11b6d0437c774c604c427d725231a98bff6c",
+      "indexed": 86,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/computation.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/computation.py",
+          "xarray/core/common.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/computation.py",
+          "xarray/core/common.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/alignment.py",
+          "xarray/core/common.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/alignment.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/computation.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6721",
+      "commit": "cc183652bf6e1273e985e1c4b3cba79c896c1193",
+      "question_sha": "c0c1ed8f076a8f926e1f9e81c7aa20501f8e5947146ab34f745a0af042e1a42f",
+      "source_sha": "fb2b146e4bc4300df51136d941204a78abe968d73387c766bef731f5917fa858",
+      "indexed": 86,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/common.py"
+      ],
+      "body_symbols": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "xarray/core/variable.py",
+          "xarray/core/indexing.py",
+          "xarray/core/dataset.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/core/variable.py",
+          "xarray/core/dataset.py",
+          "xarray/backends/api.py",
+          "xarray/core/indexing.py",
+          "xarray/core/dataarray.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 20,
+        "all3": false,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/indexing.py",
+          "xarray/backends/zarr.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/indexing.py",
+          "xarray/backends/zarr.py",
+          "xarray/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/indexing.py",
+          "xarray/core/variable.py",
+          "xarray/backends/zarr.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6744",
+      "commit": "7cc6cc991e586a6158bb656b8001234ccda25407",
+      "question_sha": "4130eab30a31bafa003d295f6353acf26a403f049235a5a680681c35bf2f28c7",
+      "source_sha": "2e0f2fb1701b4680e38bf62e1a3ec51ccfdb626798613a33ce90d4d8ffb5d98f",
+      "indexed": 86,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/rolling.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/rolling.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/rolling.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/rolling.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/util/generate_reductions.py",
+          "xarray/plot/plot.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/rolling.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/util/generate_reductions.py",
+          "xarray/plot/plot.py"
+        ]
+      },
+      "fusion": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/core/rolling.py",
+          "xarray/core/dataset.py",
+          "xarray/plot/plot.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6938",
+      "commit": "c4e40d991c28be51de9ac560ce895ac7f9b14924",
+      "question_sha": "59e7df7b98e8208b1611317a2733efa06d35b9ddc6a4b8c44c8c7a16c458f23b",
+      "source_sha": "3576b9dd253866c59ac73b3f39a4593e8e4b2e253452c3547e65735c02dba88f",
+      "indexed": 87,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataset.py",
+        "xarray/core/variable.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/common.py",
+          "xarray/core/combine.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/common.py",
+          "xarray/core/combine.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/groupby.py",
+          "xarray/core/common.py",
+          "xarray/core/coordinates.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/groupby.py",
+          "xarray/core/common.py",
+          "xarray/core/coordinates.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/common.py",
+          "xarray/core/groupby.py",
+          "xarray/backends/api.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-6992",
+      "commit": "45c0a114e2b7b27b83c9618bc05b36afac82183c",
+      "question_sha": "484070c20e6af3abe13c5a18437967fde637d20ec5ac1af486c372323f896cab",
+      "source_sha": "d5d98fddb4d8f07f39b7d8fb29456e82e91eeb1171c314842cd49f5d9c2e9181",
+      "indexed": 86,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/dataset.py",
+        "xarray/core/indexes.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/conventions.py",
+          "xarray/plot/utils.py",
+          "xarray/core/accessor_str.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/conventions.py",
+          "xarray/plot/utils.py",
+          "xarray/core/accessor_str.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/core/coordinates.py",
+          "xarray/core/dataset.py",
+          "xarray/core/merge.py",
+          "xarray/core/indexes.py",
+          "xarray/conventions.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "xarray/core/coordinates.py",
+          "xarray/core/dataset.py",
+          "xarray/core/merge.py",
+          "xarray/core/indexes.py",
+          "xarray/conventions.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/conventions.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/merge.py",
+          "xarray/core/indexes.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-7229",
+      "commit": "3aa75c8d00a4a2d4acf10d80f76b937cadb666b7",
+      "question_sha": "37486546daf318a8e0b3fae977e9ae1ab246b491513ff46a4920be470c69d255",
+      "source_sha": "71e45424e4b2b3f0b63b348082f0e87b85e10909119075e9860256b88a0828ee",
+      "indexed": 88,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/computation.py"
+      ],
+      "body_symbols": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/tutorial.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/plot/utils.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "xarray/tutorial.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/plot/utils.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/missing.py",
+          "xarray/core/groupby.py",
+          "xarray/core/dataset.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "xarray/core/common.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/missing.py",
+          "xarray/core/dataset.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "fusion": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py",
+          "xarray/core/computation.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-7233",
+      "commit": "51d37d1be95547059251076b3fadaa317750aab3",
+      "question_sha": "602057120389fc26cfa6313ce0404a89eed9662ae613db5f8d388f319bda58e0",
+      "source_sha": "9cba7575317a15d64ff81196f14ecd5797d86507071abecdbc4cb752d2b84f1e",
+      "indexed": 88,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/rolling.py"
+      ],
+      "body_symbols": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py",
+          "xarray/coding/cftimeindex.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/common.py",
+          "xarray/core/variable.py",
+          "xarray/coding/cftimeindex.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/rolling.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/core/missing.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "xarray/core/rolling.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/core/missing.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataarray.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/core/rolling.py",
+          "xarray/coding/cftimeindex.py"
+        ]
+      }
+    },
+    {
+      "id": "pydata__xarray-7393",
+      "commit": "41fef6f1352be994cd90056d47440fe9aa4c068f",
+      "question_sha": "376e582dec8a4c3d930e3a4b3dc21156b845373f717b12ba3e697ed014a569ff",
+      "source_sha": "48222ce2a31d6b85af7ead0fba6b3e3cf811172d02b616e43dd4ba200314dac0",
+      "indexed": 88,
+      "ast_fallback": 0,
+      "targets": [
+        "xarray/core/indexing.py"
+      ],
+      "body_symbols": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/netCDF4_.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "xarray/util/print_versions.py",
+          "xarray/backends/api.py",
+          "xarray/core/dataset.py",
+          "xarray/core/dataarray.py",
+          "xarray/backends/netCDF4_.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "xarray/backends/netcdf3.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/variable.py",
+          "xarray/core/groupby.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "xarray/backends/netcdf3.py",
+          "xarray/core/common.py",
+          "xarray/core/dataset.py",
+          "xarray/core/groupby.py",
+          "xarray/core/variable.py"
+        ]
+      },
+      "fusion": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "xarray/core/dataset.py",
+          "xarray/core/common.py",
+          "xarray/core/dataarray.py",
+          "xarray/core/variable.py",
+          "xarray/backends/api.py"
+        ]
+      }
+    }
+  ]
+}

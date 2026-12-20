@@ -1,0 +1,324 @@
+{
+  "version": "v1",
+  "kind": "tools",
+  "model_sha": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f",
+  "temperature": 0,
+  "thinking": false,
+  "platform": "Darwin arm64",
+  "runtime": "0.32.2",
+  "dataset": "b2599dc552555e38ac8996ccea2890154f4d2a19f022defaed31217c8e8eee55",
+  "prompt_hash": null,
+  "rows": [
+    {
+      "case": "coupon",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-100@2026.12",
+          "operator": ">=",
+          "threshold": 10000,
+          "delta": -1000,
+          "analysis": "测试用例 test_order_2 中订单金额为 10000 元，预期应减 1000 元，但实际未减，说明规则中满 100 元减 10 元的条件被错误应用为满 10000 元减 1000 元，且判断条件应为金额大于等于 10000，但源码中仅在金额大于 10000 时减 1000，导致 10000 金额未触发优惠，违反了‘含门槛金额，99.99 元不享受优惠’的描述，应修正为金额大于等于 10000 时减 1000"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 1018.38
+        },
+        {
+          "input_tokens": 241,
+          "output_tokens": 1,
+          "latency_ms": 1156.24
+        },
+        {
+          "input_tokens": 290,
+          "output_tokens": 1,
+          "latency_ms": 1415.76
+        },
+        {
+          "input_tokens": 490,
+          "output_tokens": 239,
+          "latency_ms": 10231.26
+        }
+      ],
+      "latency_ms": 13835.52
+    },
+    {
+      "case": "sparse",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-100@2026.12",
+          "operator": ">=",
+          "threshold": 10000,
+          "delta": -1000,
+          "analysis": "测试用例 test_order_2 中订单金额为 10000 元，预期应减 1000 元，但实际未正确减扣，说明规则中满 100 元减 10 元的条件被错误应用为金额大于 10000 才减，而实际应为满 10000 元减 1000 元，且门槛为 99.99 元不享受优惠，因此原逻辑中 amount > 10000 错误，应为 amount >= 10000"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 646.29
+        },
+        {
+          "input_tokens": 241,
+          "output_tokens": 1,
+          "latency_ms": 1157.79
+        },
+        {
+          "input_tokens": 290,
+          "output_tokens": 1,
+          "latency_ms": 1416.87
+        },
+        {
+          "input_tokens": 490,
+          "output_tokens": 206,
+          "latency_ms": 9441.2
+        }
+      ],
+      "latency_ms": 12688.67
+    },
+    {
+      "case": "shipping",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "SHP-49@2026.11",
+          "operator": "<",
+          "threshold": 4900,
+          "delta": 600,
+          "analysis": "测试用例 test_order_2 中订单金额为 4900，未达到 4900 元的包邮阈值，应加收 6 元运费，但实际计价为 5500，超出预期值 4900，说明条件判断错误，原规则中金额小于等于 4900 时应加收 600 元，但实际逻辑未正确识别 4900 为临界值，导致计价错误。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 683.41
+        },
+        {
+          "input_tokens": 238,
+          "output_tokens": 1,
+          "latency_ms": 1164.01
+        },
+        {
+          "input_tokens": 279,
+          "output_tokens": 1,
+          "latency_ms": 1293.52
+        },
+        {
+          "input_tokens": 476,
+          "output_tokens": 179,
+          "latency_ms": 8033.86
+        }
+      ],
+      "latency_ms": 11190.7
+    },
+    {
+      "case": "shipping-delta",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_1",
+          "rule": "SHP-99@2026.11",
+          "operator": "<",
+          "threshold": 9900,
+          "delta": 1200,
+          "analysis": "测试用例 test_order_1 中订单金额 9899 小于 9900，应加收 12 元配送费，但实际计价为 10899，期望为 11099，差额为 200 元，说明原逻辑中配送费阈值设置错误，应为小于 9900 时加收 12 元，而非 1000 元，故修正为加收 12 元。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 644.79
+        },
+        {
+          "input_tokens": 240,
+          "output_tokens": 1,
+          "latency_ms": 1159.82
+        },
+        {
+          "input_tokens": 276,
+          "output_tokens": 1,
+          "latency_ms": 1296.74
+        },
+        {
+          "input_tokens": 475,
+          "output_tokens": 184,
+          "latency_ms": 8356.43
+        }
+      ],
+      "latency_ms": 11470.02
+    },
+    {
+      "case": "points",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "PTS-500@2026.12",
+          "operator": ">=",
+          "threshold": 500,
+          "delta": 80,
+          "analysis": "测试用例 test_order_2 中订单金额为 500，预期应增加 80 分，但实际未增加，说明条件判断错误。规则中指出当累计积分达到 500 分时额外奖励 80 分，仅计算一次。源码中条件为 amount >= 501，应修正为 amount >= 500，以匹配规则条件。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 643.27
+        },
+        {
+          "input_tokens": 229,
+          "output_tokens": 1,
+          "latency_ms": 1186.99
+        },
+        {
+          "input_tokens": 264,
+          "output_tokens": 1,
+          "latency_ms": 1281.78
+        },
+        {
+          "input_tokens": 458,
+          "output_tokens": 151,
+          "latency_ms": 7042.74
+        }
+      ],
+      "latency_ms": 10174.62
+    },
+    {
+      "case": "strict",
+      "advice": {
+        "state": "FALLBACK",
+        "reason": "INVALID_OUTPUT",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 702.57
+        },
+        {
+          "input_tokens": 229,
+          "output_tokens": 1,
+          "latency_ms": 1140.75
+        },
+        {
+          "input_tokens": 261,
+          "output_tokens": 1,
+          "latency_ms": 1270.87
+        },
+        {
+          "input_tokens": 457,
+          "output_tokens": 260,
+          "latency_ms": 10654.46
+        }
+      ],
+      "latency_ms": 13776.94
+    },
+    {
+      "case": "member",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-200@2026.12",
+          "operator": ">=",
+          "threshold": 20000,
+          "delta": -3000,
+          "analysis": "测试用例 test_order_2 中订单金额为 20000，预期应减 3000 元，但实际减了 0 元，说明规则中满 20000 减 3000 的条件未正确生效。原代码中当 amount >= 20000 时减 2000，应为减 3000，故需修正 delta 为 -3000。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 114,
+          "output_tokens": 1,
+          "latency_ms": 652.32
+        },
+        {
+          "input_tokens": 247,
+          "output_tokens": 1,
+          "latency_ms": 1171.93
+        },
+        {
+          "input_tokens": 290,
+          "output_tokens": 1,
+          "latency_ms": 1400.5
+        },
+        {
+          "input_tokens": 490,
+          "output_tokens": 174,
+          "latency_ms": 7858.0
+        }
+      ],
+      "latency_ms": 11096.02
+    }
+  ],
+  "summary": {
+    "n": 7,
+    "matched": 6,
+    "calls": 28
+  }
+}

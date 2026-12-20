@@ -1,0 +1,333 @@
+{
+  "version": "v1",
+  "kind": "tools",
+  "model_sha": "0e86d9677e519323849eac1bc272caae88567a481ff188c431f70be543d9995f",
+  "temperature": 0,
+  "thinking": false,
+  "platform": "Darwin arm64",
+  "runtime": "0.32.2",
+  "dataset": "b2599dc552555e38ac8996ccea2890154f4d2a19f022defaed31217c8e8eee55",
+  "prompt_hash": null,
+  "rows": [
+    {
+      "case": "coupon",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-100@2026.12",
+          "operator": ">=",
+          "threshold": 10000,
+          "delta": -1000,
+          "analysis": "受测分支中，amount=10000，condition取值为>=10000，但实际返回值为10000，未满足threshold=10000的条件。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 485.03
+        },
+        {
+          "input_tokens": 245,
+          "output_tokens": 1,
+          "latency_ms": 461.02
+        },
+        {
+          "input_tokens": 294,
+          "output_tokens": 1,
+          "latency_ms": 557.02
+        },
+        {
+          "input_tokens": 494,
+          "output_tokens": 129,
+          "latency_ms": 2866.1
+        }
+      ],
+      "latency_ms": 4371.59
+    },
+    {
+      "case": "sparse",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-100@2026.12",
+          "operator": ">=",
+          "threshold": 10000,
+          "delta": -1000,
+          "analysis": "受测分支金额为 10000 元，规则条件为 >= 10000，但实际返回值为 10000，未满足减价条件。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 308.37
+        },
+        {
+          "input_tokens": 245,
+          "output_tokens": 1,
+          "latency_ms": 459.54
+        },
+        {
+          "input_tokens": 294,
+          "output_tokens": 1,
+          "latency_ms": 554.1
+        },
+        {
+          "input_tokens": 494,
+          "output_tokens": 125,
+          "latency_ms": 2816.45
+        }
+      ],
+      "latency_ms": 4139.81
+    },
+    {
+      "case": "shipping",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "SHP-49@2026.11",
+          "operator": "<",
+          "threshold": 4900,
+          "delta": 600,
+          "analysis": "测试用例 test_order_2 中，amount=4900，条件 operator < 4900 成立，但实际返回值为 5500，说明 delta=600 未被正确应用。修正后应为 4900+600=5500，但实际为 5500，符合预期。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 285.16
+        },
+        {
+          "input_tokens": 242,
+          "output_tokens": 1,
+          "latency_ms": 463.34
+        },
+        {
+          "input_tokens": 283,
+          "output_tokens": 1,
+          "latency_ms": 508.09
+        },
+        {
+          "input_tokens": 480,
+          "output_tokens": 159,
+          "latency_ms": 3225.64
+        }
+      ],
+      "latency_ms": 4484.16
+    },
+    {
+      "case": "shipping-delta",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_1",
+          "rule": "SHP-99@2026.11",
+          "operator": "<",
+          "threshold": 9900,
+          "delta": 1200,
+          "analysis": "测试用例 test_order_1 中，amount=9899，实际值 10899，但规则条件要求 amount < 9900，故判断失败。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 264.53
+        },
+        {
+          "input_tokens": 244,
+          "output_tokens": 1,
+          "latency_ms": 480.21
+        },
+        {
+          "input_tokens": 280,
+          "output_tokens": 1,
+          "latency_ms": 523.76
+        },
+        {
+          "input_tokens": 479,
+          "output_tokens": 120,
+          "latency_ms": 2647.14
+        }
+      ],
+      "latency_ms": 3917.19
+    },
+    {
+      "case": "points",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "PTS-500@2026.12",
+          "operator": ">=",
+          "threshold": 500,
+          "delta": 80,
+          "analysis": "受测分支中，amount=500，condition取值为500，但规则要求>=500，实际返回值为500，未满足条件。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 263.54
+        },
+        {
+          "input_tokens": 233,
+          "output_tokens": 1,
+          "latency_ms": 472.34
+        },
+        {
+          "input_tokens": 268,
+          "output_tokens": 1,
+          "latency_ms": 504.35
+        },
+        {
+          "input_tokens": 462,
+          "output_tokens": 116,
+          "latency_ms": 2604.68
+        }
+      ],
+      "latency_ms": 3846.77
+    },
+    {
+      "case": "strict",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "PTS-800@2026.12",
+          "operator": ">",
+          "threshold": 800,
+          "delta": 120,
+          "analysis": "受测分支中，amount=800时，实际值920比预期值800多120分，符合规则条件。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 261.11
+        },
+        {
+          "input_tokens": 233,
+          "output_tokens": 1,
+          "latency_ms": 464.14
+        },
+        {
+          "input_tokens": 265,
+          "output_tokens": 1,
+          "latency_ms": 506.64
+        },
+        {
+          "input_tokens": 461,
+          "output_tokens": 110,
+          "latency_ms": 2495.03
+        }
+      ],
+      "latency_ms": 3728.36
+    },
+    {
+      "case": "member",
+      "advice": {
+        "state": "FIELDS_MATCHED",
+        "calls": [
+          "read_report",
+          "read_rule",
+          "read_source"
+        ],
+        "answer": {
+          "file": "pricing.py",
+          "line": 2,
+          "test": "test_order_2",
+          "rule": "CPN-200@2026.12",
+          "operator": ">=",
+          "threshold": 20000,
+          "delta": -3000,
+          "analysis": "受测分支中，amount=20000，规则条件为amount >= 20000，但实际返回值为18000，说明delta=-3000，实际值与预期值差-3000。"
+        },
+        "rounds": 4
+      },
+      "calls": [
+        {
+          "input_tokens": 118,
+          "output_tokens": 1,
+          "latency_ms": 266.74
+        },
+        {
+          "input_tokens": 251,
+          "output_tokens": 1,
+          "latency_ms": 466.73
+        },
+        {
+          "input_tokens": 294,
+          "output_tokens": 1,
+          "latency_ms": 567.13
+        },
+        {
+          "input_tokens": 494,
+          "output_tokens": 138,
+          "latency_ms": 2991.4
+        }
+      ],
+      "latency_ms": 4293.77
+    }
+  ],
+  "summary": {
+    "n": 7,
+    "matched": 7,
+    "calls": 28
+  }
+}

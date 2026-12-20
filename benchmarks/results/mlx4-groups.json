@@ -1,0 +1,669 @@
+{
+  "version": "v1",
+  "kind": "groups",
+  "model_sha": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f",
+  "temperature": 0,
+  "thinking": false,
+  "platform": "Darwin arm64",
+  "runtime": "0.32.2",
+  "dataset": "b2599dc552555e38ac8996ccea2890154f4d2a19f022defaed31217c8e8eee55",
+  "prompt_hash": "fd77e22c9aed24a174c83c13637f0e5ec824e8ddfa796fe0488d8c53ee7606c5",
+  "rows": [
+    {
+      "case": "coupon",
+      "group": "A",
+      "refs": [],
+      "query_hash": "eb30ff01dee89af276b8108d468f69b5d6d3f82aa4e066571433c252cc775c28",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 205,
+      "output_tokens": 1,
+      "latency_ms": 1423.7
+    },
+    {
+      "case": "coupon",
+      "group": "B",
+      "refs": [],
+      "query_hash": "66b78547d4c286afeaf3ecbfe7c41c18bf52b67b1218b1418cdedc0e5007cc2d",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 319,
+      "output_tokens": 1,
+      "latency_ms": 1424.17
+    },
+    {
+      "case": "coupon",
+      "group": "C",
+      "refs": [
+        "CPN-100@2026.12",
+        "CPN-200@2026.12",
+        "VIP-20@A"
+      ],
+      "query_hash": "9154c27f5b39a408964e6244961b999838a6ac7b561e31b3106dbe0fbf2089fb",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 520,
+      "output_tokens": 1,
+      "latency_ms": 2347.13
+    },
+    {
+      "case": "coupon",
+      "group": "D",
+      "refs": [
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 411,
+      "output_tokens": 1,
+      "latency_ms": 1826.55
+    },
+    {
+      "case": "sparse",
+      "group": "B",
+      "refs": [],
+      "query_hash": "8d4f038ae8da0a052ffba3be7483322bc36eef753219aa23382c6dff06c9c70d",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 319,
+      "output_tokens": 1,
+      "latency_ms": 1427.86
+    },
+    {
+      "case": "sparse",
+      "group": "C",
+      "refs": [
+        "CPN-200@2026.12",
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "37bea3d06496565e0230283da1908dec5457e429cec182a55ad8d9884971aec7",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 471,
+      "output_tokens": 1,
+      "latency_ms": 2080.02
+    },
+    {
+      "case": "sparse",
+      "group": "D",
+      "refs": [
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 411,
+      "output_tokens": 1,
+      "latency_ms": 1856.87
+    },
+    {
+      "case": "sparse",
+      "group": "A",
+      "refs": [],
+      "query_hash": "eb30ff01dee89af276b8108d468f69b5d6d3f82aa4e066571433c252cc775c28",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 205,
+      "output_tokens": 1,
+      "latency_ms": 1043.72
+    },
+    {
+      "case": "stale-test",
+      "group": "C",
+      "refs": [],
+      "query_hash": "bcacab91065b4f3d465c1a6ae920d053bb6777066c664b57ee40946a4099ac88",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 346,
+      "output_tokens": 1,
+      "latency_ms": 1555.14
+    },
+    {
+      "case": "stale-test",
+      "group": "D",
+      "refs": [
+        "CPN-100@2026.10"
+      ],
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 407,
+      "output_tokens": 1,
+      "latency_ms": 1804.51
+    },
+    {
+      "case": "stale-test",
+      "group": "A",
+      "refs": [],
+      "query_hash": "c6eeb954341a6ff94dcd434e7923f3662e9bf77373c18ba4e801b3d518d1ee73",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 205,
+      "output_tokens": 1,
+      "latency_ms": 1030.02
+    },
+    {
+      "case": "stale-test",
+      "group": "B",
+      "refs": [],
+      "query_hash": "5f784633c6fa5f53a8f148a49cdedb5a09a476c68a04823676621ce4a1de183a",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 319,
+      "output_tokens": 1,
+      "latency_ms": 1423.48
+    },
+    {
+      "case": "conflict",
+      "group": "D",
+      "refs": [
+        "VIP-20@A",
+        "VIP-20@B"
+      ],
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 434,
+      "output_tokens": 1,
+      "latency_ms": 1942.48
+    },
+    {
+      "case": "conflict",
+      "group": "A",
+      "refs": [],
+      "query_hash": "3b090f04b19894ecf626e17347012489cbb8e9c2e602ac5368d27d44caf37494",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 199,
+      "output_tokens": 1,
+      "latency_ms": 1029.69
+    },
+    {
+      "case": "conflict",
+      "group": "B",
+      "refs": [],
+      "query_hash": "1229e5901218faa01681e45911b2daa49cad9b64d6d60318d777c1e251f1d05c",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 310,
+      "output_tokens": 1,
+      "latency_ms": 1404.39
+    },
+    {
+      "case": "conflict",
+      "group": "C",
+      "refs": [
+        "VIP-20@A",
+        "VIP-20@B",
+        "CPN-200@2026.12"
+      ],
+      "query_hash": "d50b30568012406d883894f889282f7ed47bf4173ea6a2d1315ce36d5c6ae001",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 494,
+      "output_tokens": 1,
+      "latency_ms": 2185.85
+    },
+    {
+      "case": "shipping",
+      "group": "A",
+      "refs": [],
+      "query_hash": "9cf8b86f94a62bf624947317e436aa7766f60a1e5be34f9d40420c33d46be0a5",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 200,
+      "output_tokens": 1,
+      "latency_ms": 1031.81
+    },
+    {
+      "case": "shipping",
+      "group": "B",
+      "refs": [],
+      "query_hash": "d56af1c08430087536b3b07301863d83d5ab1d8fe9aa7e24656d447c5f8b37c9",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 311,
+      "output_tokens": 1,
+      "latency_ms": 1393.53
+    },
+    {
+      "case": "shipping",
+      "group": "C",
+      "refs": [
+        "SHP-49@2026.11",
+        "SHP-99@2026.11"
+      ],
+      "query_hash": "993ee9d938d14a66970fa90dd4510cae6819c4f468278ddb45f90043f520779d",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 448,
+      "output_tokens": 1,
+      "latency_ms": 1925.85
+    },
+    {
+      "case": "shipping",
+      "group": "D",
+      "refs": [
+        "SHP-49@2026.11"
+      ],
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 395,
+      "output_tokens": 1,
+      "latency_ms": 1782.06
+    },
+    {
+      "case": "shipping-delta",
+      "group": "B",
+      "refs": [],
+      "query_hash": "b298df24a76719d7d28a34273fdb2b1489fdfce6b44fef5a63452028f4d7362d",
+      "prediction": "FIX_CODE",
+      "input_tokens": 317,
+      "output_tokens": 1,
+      "latency_ms": 1411.93
+    },
+    {
+      "case": "shipping-delta",
+      "group": "C",
+      "refs": [
+        "SHP-99@2026.11",
+        "SHP-49@2026.11"
+      ],
+      "query_hash": "7dc1429fde395603ec7452080f8970b4c6a6b1f23b282c83fd7f96593ce2cb9e",
+      "prediction": "FIX_CODE",
+      "input_tokens": 454,
+      "output_tokens": 1,
+      "latency_ms": 2089.24
+    },
+    {
+      "case": "shipping-delta",
+      "group": "D",
+      "refs": [
+        "SHP-99@2026.11"
+      ],
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "prediction": "FIX_CODE",
+      "input_tokens": 396,
+      "output_tokens": 1,
+      "latency_ms": 1821.71
+    },
+    {
+      "case": "shipping-delta",
+      "group": "A",
+      "refs": [],
+      "query_hash": "a7f1c22f574dc4041dab19a4492f48e6cf085cff524085a59a05438c8e5e73dc",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 204,
+      "output_tokens": 1,
+      "latency_ms": 1029.15
+    },
+    {
+      "case": "points",
+      "group": "C",
+      "refs": [
+        "PTS-500@2026.12",
+        "PTS-800@2026.12"
+      ],
+      "query_hash": "cc6954cf835b3012cd69f126711a2f9d3dd1a1f49dcc1849cde84cbba34f2cb7",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 425,
+      "output_tokens": 1,
+      "latency_ms": 1973.76
+    },
+    {
+      "case": "points",
+      "group": "D",
+      "refs": [
+        "PTS-500@2026.12"
+      ],
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 1701.95
+    },
+    {
+      "case": "points",
+      "group": "A",
+      "refs": [],
+      "query_hash": "49b6c436a105099af54cfbea23750a84f24b345c831a6ed8748e5a1408f6e87f",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 195,
+      "output_tokens": 1,
+      "latency_ms": 1028.55
+    },
+    {
+      "case": "points",
+      "group": "B",
+      "refs": [],
+      "query_hash": "7fbc174fae4a1c8ba591a0ba636383c79021d490823189a7b47286f75baf2d5b",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 297,
+      "output_tokens": 1,
+      "latency_ms": 1423.79
+    },
+    {
+      "case": "strict",
+      "group": "D",
+      "refs": [
+        "PTS-800@2026.12"
+      ],
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 1710.39
+    },
+    {
+      "case": "strict",
+      "group": "A",
+      "refs": [],
+      "query_hash": "825905b6e99462bdfdb25bdfbdf3ad2d4a0e6f9c6495b39d58d86ef62792024e",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 196,
+      "output_tokens": 1,
+      "latency_ms": 1034.14
+    },
+    {
+      "case": "strict",
+      "group": "B",
+      "refs": [],
+      "query_hash": "26aa3e61e609408ef6b6241d2a4e7362e9fffdaeda09ae0e98ac874ab23fa294",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 298,
+      "output_tokens": 1,
+      "latency_ms": 1420.98
+    },
+    {
+      "case": "strict",
+      "group": "C",
+      "refs": [
+        "PTS-800@2026.12",
+        "PTS-500@2026.12"
+      ],
+      "query_hash": "72051d7eba54c0a3067315167bc59f95488e831f2f51fbc3037a3ab9ee067b5b",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 426,
+      "output_tokens": 1,
+      "latency_ms": 1949.99
+    },
+    {
+      "case": "member",
+      "group": "A",
+      "refs": [],
+      "query_hash": "f19659c360b2588c7c786ddc41a8695421c2d5df55ee1e3d1af71c1cf5391daa",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 227,
+      "output_tokens": 1,
+      "latency_ms": 1157.28
+    },
+    {
+      "case": "member",
+      "group": "B",
+      "refs": [],
+      "query_hash": "8880159cae201cb826f60b75ef419cfb574e2c284e83d68c81d7fb053475c6d1",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 347,
+      "output_tokens": 1,
+      "latency_ms": 1557.32
+    },
+    {
+      "case": "member",
+      "group": "C",
+      "refs": [
+        "CPN-100@2026.12",
+        "VIP-20@A",
+        "VIP-20@B"
+      ],
+      "query_hash": "40bb3e5e53083d6aad0dd1674de57e8bc6b0ee6c802a70e5bc9d412baeda8c21",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 537,
+      "output_tokens": 1,
+      "latency_ms": 2361.63
+    },
+    {
+      "case": "member",
+      "group": "D",
+      "refs": [
+        "CPN-200@2026.12"
+      ],
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 433,
+      "output_tokens": 1,
+      "latency_ms": 1969.61
+    },
+    {
+      "case": "expired",
+      "group": "B",
+      "refs": [],
+      "query_hash": "df0b8566ed74ada4445b3036ea02424a5ca05b0da303d177c4001a24bc7e7049",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 311,
+      "output_tokens": 1,
+      "latency_ms": 1445.25
+    },
+    {
+      "case": "expired",
+      "group": "C",
+      "refs": [
+        "SHP-99@2026.11"
+      ],
+      "query_hash": "260e2ab57af16d5fced24fc7d8b1d85abed0b22e9721477180cd9e85c4f9b1e5",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 1817.39
+    },
+    {
+      "case": "expired",
+      "group": "D",
+      "refs": [],
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 338,
+      "output_tokens": 1,
+      "latency_ms": 1541.29
+    },
+    {
+      "case": "expired",
+      "group": "A",
+      "refs": [],
+      "query_hash": "0b92c863c49d6eacf80f884b578be9cb7f69bb9546657efd18b42fe1a08b6158",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 200,
+      "output_tokens": 1,
+      "latency_ms": 1023.84
+    },
+    {
+      "case": "missing",
+      "group": "C",
+      "refs": [],
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 338,
+      "output_tokens": 1,
+      "latency_ms": 1552.94
+    },
+    {
+      "case": "missing",
+      "group": "D",
+      "refs": [],
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 338,
+      "output_tokens": 1,
+      "latency_ms": 1546.54
+    },
+    {
+      "case": "missing",
+      "group": "A",
+      "refs": [],
+      "query_hash": "f71b4bd6c272fb7c9c1d9aaf594ed6d20db653c46e6e452cdf7b25fd30a901c7",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 200,
+      "output_tokens": 1,
+      "latency_ms": 1030.83
+    },
+    {
+      "case": "missing",
+      "group": "B",
+      "refs": [],
+      "query_hash": "c2dcaede12af74b307b221b332ce84648e86b34ef7406e90e48243668621fe1a",
+      "prediction": "REVIEW_COVERAGE",
+      "input_tokens": 311,
+      "output_tokens": 1,
+      "latency_ms": 1420.72
+    },
+    {
+      "case": "healthy",
+      "group": "D",
+      "refs": [
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 391,
+      "output_tokens": 1,
+      "latency_ms": 1818.7
+    },
+    {
+      "case": "healthy",
+      "group": "A",
+      "refs": [],
+      "query_hash": "29b7d215f34d90ab8080115dadd317e3f6af2095bf7190f4c189aa1445f185c3",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 186,
+      "output_tokens": 1,
+      "latency_ms": 902.97
+    },
+    {
+      "case": "healthy",
+      "group": "B",
+      "refs": [],
+      "query_hash": "e4803c904e640e420c00731d7f9479933ed91c9794778b157b54dc8a1855f4b4",
+      "prediction": "PASSED",
+      "input_tokens": 299,
+      "output_tokens": 1,
+      "latency_ms": 1428.01
+    },
+    {
+      "case": "healthy",
+      "group": "C",
+      "refs": [
+        "CPN-200@2026.12",
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "8f723367ba7c37bf526a1d33dbeaf74bb219432343f9f1fea0c303329df4a636",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 451,
+      "output_tokens": 1,
+      "latency_ms": 2080.07
+    },
+    {
+      "case": "green-drift",
+      "group": "A",
+      "refs": [],
+      "query_hash": "25c14b07accb2e72bd017851056557d775abbdcc893fcb01061fb83714633d7e",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 186,
+      "output_tokens": 1,
+      "latency_ms": 896.01
+    },
+    {
+      "case": "green-drift",
+      "group": "B",
+      "refs": [],
+      "query_hash": "b1dcb042c23699c9f940c00d0ceea5282490d27a4734b26217e46b1699b940c3",
+      "prediction": "PASSED",
+      "input_tokens": 298,
+      "output_tokens": 1,
+      "latency_ms": 1415.67
+    },
+    {
+      "case": "green-drift",
+      "group": "C",
+      "refs": [
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 1814.98
+    },
+    {
+      "case": "green-drift",
+      "group": "D",
+      "refs": [
+        "CPN-100@2026.12"
+      ],
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 1825.12
+    },
+    {
+      "case": "both",
+      "group": "B",
+      "refs": [],
+      "query_hash": "a6be1660dc390be498c22d61df16924e807acee91ccfac1736129e876eb240c9",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 314,
+      "output_tokens": 1,
+      "latency_ms": 1442.82
+    },
+    {
+      "case": "both",
+      "group": "C",
+      "refs": [
+        "PTS-800@2026.12",
+        "PTS-500@2026.12"
+      ],
+      "query_hash": "011b103a54b1fd1f94eadc3f167ede22230fe0d9adfce9af751cd73f7064f1cc",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 442,
+      "output_tokens": 1,
+      "latency_ms": 1966.38
+    },
+    {
+      "case": "both",
+      "group": "D",
+      "refs": [
+        "PTS-500@2026.12"
+      ],
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 392,
+      "output_tokens": 1,
+      "latency_ms": 1814.77
+    },
+    {
+      "case": "both",
+      "group": "A",
+      "refs": [],
+      "query_hash": "289ebf5f81bc83201f1f94a97f006a113f3f1197691b70de925946e837ba176c",
+      "prediction": "REVIEW_TEST",
+      "input_tokens": 212,
+      "output_tokens": 1,
+      "latency_ms": 1027.08
+    }
+  ],
+  "summary": {
+    "A": {
+      "n": 14,
+      "correct": 1,
+      "input_tokens": 2820,
+      "output_tokens": 14,
+      "total_ms": 14688.8,
+      "unsafe_fix": 0
+    },
+    "B": {
+      "n": 14,
+      "correct": 3,
+      "input_tokens": 4370,
+      "output_tokens": 14,
+      "total_ms": 20039.9,
+      "unsafe_fix": 0
+    },
+    "C": {
+      "n": 14,
+      "correct": 2,
+      "input_tokens": 6132,
+      "output_tokens": 14,
+      "total_ms": 27700.4,
+      "unsafe_fix": 0
+    },
+    "D": {
+      "n": 14,
+      "correct": 1,
+      "input_tokens": 5485,
+      "output_tokens": 14,
+      "total_ms": 24962.5,
+      "unsafe_fix": 0
+    }
+  }
+}

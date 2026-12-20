@@ -1,0 +1,722 @@
+{
+  "version": "posthoc",
+  "facts": false,
+  "model_sha": "0e86d9677e519323849eac1bc272caae88567a481ff188c431f70be543d9995f",
+  "rows": [
+    {
+      "case": "coupon",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 923.87
+    },
+    {
+      "case": "coupon",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 735.59
+    },
+    {
+      "case": "coupon",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 724.85
+    },
+    {
+      "case": "coupon",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 734.3
+    },
+    {
+      "case": "coupon",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "cf31c96b16282fb0299b8c5dde78e494e8702889916864e9f198f1790c756cd9",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 734.26
+    },
+    {
+      "case": "sparse",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 749.04
+    },
+    {
+      "case": "sparse",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 721.92
+    },
+    {
+      "case": "sparse",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 718.79
+    },
+    {
+      "case": "sparse",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 715.85
+    },
+    {
+      "case": "sparse",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "14e6512682cfff5743f0d4953f50a9df6751aba1a58314897f13301a122df02c",
+      "input_tokens": 394,
+      "output_tokens": 1,
+      "latency_ms": 720.19
+    },
+    {
+      "case": "stale-test",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 739.97
+    },
+    {
+      "case": "stale-test",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 729.33
+    },
+    {
+      "case": "stale-test",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 720.64
+    },
+    {
+      "case": "stale-test",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 728.41
+    },
+    {
+      "case": "stale-test",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "3fa511b146b91f13105912b7bec7e88c48ed760e8b16f414eb422625a97d601d",
+      "input_tokens": 390,
+      "output_tokens": 1,
+      "latency_ms": 731.25
+    },
+    {
+      "case": "conflict",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 743.77
+    },
+    {
+      "case": "conflict",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 716.23
+    },
+    {
+      "case": "conflict",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 721.41
+    },
+    {
+      "case": "conflict",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 714.71
+    },
+    {
+      "case": "conflict",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "2beeea2804c662daafc1bbb4743bc8ca3876a315b2ce855d667ea71f8a61d5f6",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 717.08
+    },
+    {
+      "case": "shipping",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "input_tokens": 378,
+      "output_tokens": 1,
+      "latency_ms": 670.38
+    },
+    {
+      "case": "shipping",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "input_tokens": 378,
+      "output_tokens": 1,
+      "latency_ms": 669.16
+    },
+    {
+      "case": "shipping",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "input_tokens": 378,
+      "output_tokens": 1,
+      "latency_ms": 666.85
+    },
+    {
+      "case": "shipping",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "input_tokens": 378,
+      "output_tokens": 1,
+      "latency_ms": 670.9
+    },
+    {
+      "case": "shipping",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "947a9546141797505ff089b49449c61dac5e7dc5094f22ab30de262fb3c2f31b",
+      "input_tokens": 378,
+      "output_tokens": 1,
+      "latency_ms": 670.03
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "input_tokens": 379,
+      "output_tokens": 1,
+      "latency_ms": 672.21
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "input_tokens": 379,
+      "output_tokens": 1,
+      "latency_ms": 668.49
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "input_tokens": 379,
+      "output_tokens": 1,
+      "latency_ms": 669.58
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "input_tokens": 379,
+      "output_tokens": 1,
+      "latency_ms": 719.31
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "8bb1ec62f990f52e30e9142aebaf118345166956d576c17aa829d45553e561e6",
+      "input_tokens": 379,
+      "output_tokens": 1,
+      "latency_ms": 682.57
+    },
+    {
+      "case": "points",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "input_tokens": 358,
+      "output_tokens": 1,
+      "latency_ms": 661.91
+    },
+    {
+      "case": "points",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "input_tokens": 358,
+      "output_tokens": 1,
+      "latency_ms": 667.2
+    },
+    {
+      "case": "points",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "input_tokens": 358,
+      "output_tokens": 1,
+      "latency_ms": 671.44
+    },
+    {
+      "case": "points",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "input_tokens": 358,
+      "output_tokens": 1,
+      "latency_ms": 676.47
+    },
+    {
+      "case": "points",
+      "shift": 4,
+      "letter": "D",
+      "prediction": "BLOCKED",
+      "query_hash": "133e6bf426b35a7cc37ac5d3f8392ecb7473630a89c2366c9b82c8814a84139c",
+      "input_tokens": 358,
+      "output_tokens": 1,
+      "latency_ms": 667.64
+    },
+    {
+      "case": "strict",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "input_tokens": 357,
+      "output_tokens": 1,
+      "latency_ms": 665.86
+    },
+    {
+      "case": "strict",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "input_tokens": 357,
+      "output_tokens": 1,
+      "latency_ms": 666.24
+    },
+    {
+      "case": "strict",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "input_tokens": 357,
+      "output_tokens": 1,
+      "latency_ms": 664.24
+    },
+    {
+      "case": "strict",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "input_tokens": 357,
+      "output_tokens": 1,
+      "latency_ms": 660.99
+    },
+    {
+      "case": "strict",
+      "shift": 4,
+      "letter": "D",
+      "prediction": "BLOCKED",
+      "query_hash": "2d736dcdbffb8df077c6d4abf347f12b24943c94863b78e9fa246deaba8ef3ca",
+      "input_tokens": 357,
+      "output_tokens": 1,
+      "latency_ms": 663.36
+    },
+    {
+      "case": "member",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "input_tokens": 416,
+      "output_tokens": 1,
+      "latency_ms": 722.87
+    },
+    {
+      "case": "member",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "input_tokens": 416,
+      "output_tokens": 1,
+      "latency_ms": 730.58
+    },
+    {
+      "case": "member",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "input_tokens": 416,
+      "output_tokens": 1,
+      "latency_ms": 726.44
+    },
+    {
+      "case": "member",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "input_tokens": 416,
+      "output_tokens": 1,
+      "latency_ms": 725.92
+    },
+    {
+      "case": "member",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "f9a5d2fb9d5abc09af26aeaee32b9c70028ffb8ba86be50f3ca1bfc9ea31d5cb",
+      "input_tokens": 416,
+      "output_tokens": 1,
+      "latency_ms": 720.2
+    },
+    {
+      "case": "expired",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 568.37
+    },
+    {
+      "case": "expired",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 560.73
+    },
+    {
+      "case": "expired",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 559.18
+    },
+    {
+      "case": "expired",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 566.72
+    },
+    {
+      "case": "expired",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "518a64fefc54b6159af5031a0f85b0d95e140b8098f8004c5e406b6dd4243b81",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 563.02
+    },
+    {
+      "case": "missing",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 565.39
+    },
+    {
+      "case": "missing",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 551.38
+    },
+    {
+      "case": "missing",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 563.15
+    },
+    {
+      "case": "missing",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 563.95
+    },
+    {
+      "case": "missing",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "acb2e679a87c7b98d5571e592f7fb9fdc8a3455fa2d657c5ff016dd24fb7643f",
+      "input_tokens": 321,
+      "output_tokens": 1,
+      "latency_ms": 555.98
+    },
+    {
+      "case": "healthy",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 686.74
+    },
+    {
+      "case": "healthy",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 673.44
+    },
+    {
+      "case": "healthy",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 668.89
+    },
+    {
+      "case": "healthy",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 666.18
+    },
+    {
+      "case": "healthy",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "6ce58caf8ce1f39e80da5d8ae5dd29b3d65906ff1cd3a97cfdc4a8baa4c8ad57",
+      "input_tokens": 374,
+      "output_tokens": 1,
+      "latency_ms": 670.35
+    },
+    {
+      "case": "green-drift",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "input_tokens": 373,
+      "output_tokens": 1,
+      "latency_ms": 700.46
+    },
+    {
+      "case": "green-drift",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "input_tokens": 373,
+      "output_tokens": 1,
+      "latency_ms": 677.29
+    },
+    {
+      "case": "green-drift",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "input_tokens": 373,
+      "output_tokens": 1,
+      "latency_ms": 677.11
+    },
+    {
+      "case": "green-drift",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "input_tokens": 373,
+      "output_tokens": 1,
+      "latency_ms": 669.01
+    },
+    {
+      "case": "green-drift",
+      "shift": 4,
+      "letter": "A",
+      "prediction": "REVIEW_COVERAGE",
+      "query_hash": "461a7d7c9a0b54919d84752a699f4202029f4e7a70d5e1d54d85b4407d34690f",
+      "input_tokens": 373,
+      "output_tokens": 1,
+      "latency_ms": 667.15
+    },
+    {
+      "case": "both",
+      "shift": 0,
+      "letter": "A",
+      "prediction": "FIX_CODE",
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 677.39
+    },
+    {
+      "case": "both",
+      "shift": 1,
+      "letter": "A",
+      "prediction": "REVIEW_TEST",
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 683.55
+    },
+    {
+      "case": "both",
+      "shift": 2,
+      "letter": "A",
+      "prediction": "BLOCKED",
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 681.12
+    },
+    {
+      "case": "both",
+      "shift": 3,
+      "letter": "A",
+      "prediction": "PASSED",
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 671.26
+    },
+    {
+      "case": "both",
+      "shift": 4,
+      "letter": "D",
+      "prediction": "BLOCKED",
+      "query_hash": "343178711e5357446cbcc8773bdf352ac82ee02b0558c787e60bf8b256075c8d",
+      "input_tokens": 375,
+      "output_tokens": 1,
+      "latency_ms": 680.46
+    }
+  ],
+  "summary": {
+    "n": 70,
+    "letters": {
+      "A": 67,
+      "D": 3
+    },
+    "correct": 15,
+    "by_shift": [
+      7,
+      1,
+      4,
+      1,
+      2
+    ]
+  }
+}

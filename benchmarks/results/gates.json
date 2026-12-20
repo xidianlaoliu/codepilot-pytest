@@ -1,0 +1,78 @@
+{
+  "scope": "controlled coupon evidence replay, 3-attempt limit, no model",
+  "summary": {
+    "false_start": 0,
+    "negative_n": 5,
+    "missed": 0,
+    "positive_n": 2,
+    "independent_ok": 7
+  },
+  "rows": [
+    {
+      "case": "ok",
+      "allowed_B": true,
+      "calls": 1,
+      "reasons": [
+        "ASSERTION_FAILED"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "recover",
+      "allowed_B": true,
+      "calls": 1,
+      "reasons": [
+        "REPORT_MISSING",
+        "ASSERTION_FAILED"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "missing_limit",
+      "allowed_B": false,
+      "calls": 0,
+      "reasons": [
+        "REPORT_MISSING",
+        "REPORT_MISSING",
+        "REPORT_MISSING"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "missing_explained",
+      "allowed_B": false,
+      "calls": 0,
+      "reasons": [
+        "REPORT_MISSING"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "approval_denied",
+      "allowed_B": false,
+      "calls": 0,
+      "reasons": [
+        "DENIED"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "wrong_report",
+      "allowed_B": false,
+      "calls": 0,
+      "reasons": [
+        "WRONG_RUN"
+      ],
+      "independent_C_ok": true
+    },
+    {
+      "case": "model_error",
+      "allowed_B": false,
+      "calls": 0,
+      "reasons": [
+        "MODEL_ERROR"
+      ],
+      "independent_C_ok": true
+    }
+  ]
+}

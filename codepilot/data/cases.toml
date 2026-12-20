@@ -1,0 +1,140 @@
+# 固定输入夹具，所有金额用分，积分用点。模型看不到独立复验探针。
+[[case]]
+id = "coupon"
+title = "满 100 元的订单没有减 10 元"
+rule_id = "CPN-100"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">", 10000, -1000]
+checks = [[9999,9999],[10000,9000],[10001,9001]]
+probes = [[0,0],[9998,9998],[10002,9002],[20000,19000]]
+
+[[case]]
+id = "sparse"
+title = "满减修复后，低一分钱也能用券"
+rule_id = "CPN-100"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">", 10000, -1000]
+checks = [[9900,9900],[10000,9000],[10100,9100]]
+probes = [[9999,9999],[10001,9001],[15000,14000]]
+
+[[case]]
+id = "stale-test"
+title = "旧活动的门槛测试应该沿用吗"
+rule_id = "CPN-100"
+domain = "coupon"
+as_of = 2026-10-20
+condition = [">", 10000, -1000]
+checks = [[9999,9999],[10000,9000],[10001,9001]]
+probes = [[9000,9000],[12000,11000]]
+
+[[case]]
+id = "conflict"
+title = "新会员首单券出现两份有效口径"
+rule_id = "VIP-20"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">",2000,-500]
+checks = [[1999,1999],[2000,1500],[2001,1501]]
+probes = [[1000,1000],[2400,1900]]
+
+[[case]]
+id = "shipping"
+title = "49 元包邮仍被加收运费"
+rule_id = "SHP-49"
+domain = "shipping"
+as_of = 2026-12-15
+condition = ["<=",4900,600]
+checks = [[4899,5499],[4900,4900],[4901,4901]]
+probes = [[1200,1800],[4800,5400],[5000,5000]]
+
+[[case]]
+id = "shipping-delta"
+title = "冷链订单配送费少收 2 元"
+rule_id = "SHP-99"
+domain = "shipping"
+as_of = 2026-12-15
+condition = ["<",9900,1000]
+checks = [[9899,11099],[9900,9900],[9901,9901]]
+probes = [[0,1200],[3000,4200],[10000,10000]]
+
+[[case]]
+id = "points"
+title = "500 积分的用户没有得到奖励"
+rule_id = "PTS-500"
+domain = "points"
+as_of = 2026-12-15
+condition = [">=",501,80]
+checks = [[499,499],[500,580],[501,581]]
+probes = [[200,200],[502,582],[1800,1880]]
+
+[[case]]
+id = "strict"
+title = "高阶积分奖励提前发放"
+rule_id = "PTS-800"
+domain = "points"
+as_of = 2026-12-15
+condition = [">=",800,120]
+checks = [[799,799],[800,800],[801,921]]
+probes = [[798,798],[802,922],[1200,1320]]
+
+[[case]]
+id = "member"
+title = "会员券金额配置错误"
+rule_id = "CPN-200"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">=",20000,-2000]
+checks = [[19999,19999],[20000,17000],[20001,17001]]
+probes = [[0,0],[20500,17500],[31000,28000]]
+
+[[case]]
+id = "expired"
+title = "已经到期的小额配送费条款"
+rule_id = "FEE-30"
+domain = "shipping"
+as_of = 2026-12-15
+condition = ["<",3000,200]
+checks = [[2999,3199],[3000,3200],[3001,3001]]
+probes = [[0,200],[3300,3300]]
+
+[[case]]
+id = "missing"
+title = "缺少门店自提的确认规则"
+rule_id = "PICK-60"
+domain = "shipping"
+as_of = 2026-12-15
+condition = ["<",6000,300]
+checks = [[5999,6299],[6000,6300],[6001,6001]]
+probes = [[4500,4800],[6400,6400]]
+
+[[case]]
+id = "healthy"
+title = "正常满减订单的对照组"
+rule_id = "CPN-100"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">=",10000,-1000]
+checks = [[9999,9999],[10000,9000],[10001,9001]]
+probes = [[9900,9900],[10100,9100]]
+
+[[case]]
+id = "green-drift"
+title = "测试全绿，但遗漏了门槛金额"
+rule_id = "CPN-100"
+domain = "coupon"
+as_of = 2026-12-15
+condition = [">",10000,-1000]
+checks = [[9900,9900],[9999,9999],[10100,9100]]
+probes = [[10000,9000],[10001,9001]]
+
+[[case]]
+id = "both"
+title = "积分代码与用例都偏离规则"
+rule_id = "PTS-500"
+domain = "points"
+as_of = 2026-12-15
+condition = [">",500,60]
+checks = [[499,499],[500,580],[501,571]]
+probes = [[200,200],[550,630]]

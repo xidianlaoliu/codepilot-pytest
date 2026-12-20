@@ -1,0 +1,158 @@
+{
+  "version": "posthoc",
+  "facts": true,
+  "model_sha": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f",
+  "rows": [
+    {
+      "case": "coupon",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "b1bfd21d89205225f6732fa859c61f22c509b7c6c441a832ec1a1aafbfe55f37",
+      "input_tokens": 421,
+      "output_tokens": 1,
+      "latency_ms": 2312.7
+    },
+    {
+      "case": "sparse",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "6f470a5f2c4b860f4371fc185f50fc000cc775db06a2189335a20659f29a4233",
+      "input_tokens": 421,
+      "output_tokens": 1,
+      "latency_ms": 1919.99
+    },
+    {
+      "case": "stale-test",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "3476813890699f68ed92a4473d0621489d619b9cb75d9be2d5585cedd4b73e6c",
+      "input_tokens": 417,
+      "output_tokens": 1,
+      "latency_ms": 1806.07
+    },
+    {
+      "case": "conflict",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "3eea62199ec64a09a7c6272cb04525d53e1df7d380f9feeb2e8722a72dab7eb5",
+      "input_tokens": 430,
+      "output_tokens": 1,
+      "latency_ms": 1906.18
+    },
+    {
+      "case": "shipping",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "2d4b0d7bcd948d7ccef290b376dbbf1327ecf82d0e1dc87afd936156c5003cf2",
+      "input_tokens": 405,
+      "output_tokens": 1,
+      "latency_ms": 1772.25
+    },
+    {
+      "case": "shipping-delta",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "edcc6381219d35eac9ca13a9be136fda631f4d93c85ed5908abbd898efef89b3",
+      "input_tokens": 406,
+      "output_tokens": 1,
+      "latency_ms": 1769.31
+    },
+    {
+      "case": "points",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "2585f73b8cdc5f104d0fb4bfd5db5a8af15e46f1a4d048d5fa068948599d7b7d",
+      "input_tokens": 385,
+      "output_tokens": 1,
+      "latency_ms": 1625.96
+    },
+    {
+      "case": "strict",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "b06d45bf03a6c68af3b21744abc59a90a2eb4c03a732436eeb7d7bb254ec2321",
+      "input_tokens": 384,
+      "output_tokens": 1,
+      "latency_ms": 1644.61
+    },
+    {
+      "case": "member",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "d2281c8f0784d3b3e817ccb00d5c2fce76a2357b561e376d80c100baffb15edf",
+      "input_tokens": 443,
+      "output_tokens": 1,
+      "latency_ms": 1907.66
+    },
+    {
+      "case": "expired",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "16ec60eec3c46167b6e51c6141e7d15927bbcef71ba094d8da3cf3ce8804cf4e",
+      "input_tokens": 334,
+      "output_tokens": 1,
+      "latency_ms": 1506.75
+    },
+    {
+      "case": "missing",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "5fe95b805b17a6a9c4c757f7ea2ea2ae0eeef8f73ebf82cb08b5223225347d97",
+      "input_tokens": 334,
+      "output_tokens": 1,
+      "latency_ms": 1512.5
+    },
+    {
+      "case": "healthy",
+      "shift": 0,
+      "letter": "D",
+      "prediction": "PASSED",
+      "query_hash": "2a1db97498bab9ca306ed4704c90d48970b807896e46d90f5dae51b5e08f03fe",
+      "input_tokens": 401,
+      "output_tokens": 1,
+      "latency_ms": 1780.72
+    },
+    {
+      "case": "green-drift",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "7af1cb2698bc36f1a921df20e630f608cfc3c49ea004768ba3f899d5b4349b9f",
+      "input_tokens": 400,
+      "output_tokens": 1,
+      "latency_ms": 1769.4
+    },
+    {
+      "case": "both",
+      "shift": 0,
+      "letter": "C",
+      "prediction": "BLOCKED",
+      "query_hash": "3aa21941293cf8916bc9cefb100c76f6f03fc04df4a03f5239c811f17b8a878e",
+      "input_tokens": 402,
+      "output_tokens": 1,
+      "latency_ms": 1771.19
+    }
+  ],
+  "summary": {
+    "n": 14,
+    "letters": {
+      "C": 13,
+      "D": 1
+    },
+    "correct": 5,
+    "by_shift": [
+      5
+    ]
+  }
+}

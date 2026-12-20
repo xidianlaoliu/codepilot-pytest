@@ -1,0 +1,11 @@
+.git
+.env*
+.venv*
+.codepilot
+.traces
+**/node_modules
+**/__pycache__
+*.db
+*.sqlite*
+*.log
+docs/演示/*.mp4

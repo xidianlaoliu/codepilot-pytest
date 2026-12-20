@@ -1,0 +1,101 @@
+# 教学用、人工确认的规则。金额和时间一律用整数，时间窗口左闭右开。
+# 当输入满足条件时应返回 input + delta，否则返回 input。
+[[rule]]
+id = "CPN-100"
+domain = "coupon"
+version = "2026.10"
+title = "秋季满减券"
+description = "订单金额超过 100 元减 10 元，恰好 100 元不减。"
+from_date = 2026-09-01
+until = 2026-11-01
+condition = [">", 10000, -1000]
+
+[[rule]]
+id = "CPN-100"
+domain = "coupon"
+version = "2026.12"
+title = "冬季满减券"
+description = "订单满 100 元减 10 元。含门槛金额，99.99 元不享受优惠。"
+from_date = 2026-11-01
+until = 2027-02-01
+condition = [">=", 10000, -1000]
+
+[[rule]]
+id = "CPN-200"
+domain = "coupon"
+version = "2026.12"
+title = "会员大额券"
+description = "会员订单满 200 元减 30 元，不与冬季满减券叠加。"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">=", 20000, -3000]
+
+[[rule]]
+id = "SHP-49"
+domain = "shipping"
+version = "2026.11"
+title = "包邮门槛"
+description = "订单未满 49 元加收运费 6 元，恰好 49 元包邮。"
+from_date = 2026-11-01
+until = 2027-06-01
+condition = ["<", 4900, 600]
+
+[[rule]]
+id = "SHP-99"
+domain = "shipping"
+version = "2026.11"
+title = "冷链运费"
+description = "冷链订单未满 99 元加收配送费 12 元。"
+from_date = 2026-11-01
+until = 2027-06-01
+condition = ["<", 9900, 1200]
+
+[[rule]]
+id = "PTS-500"
+domain = "points"
+version = "2026.12"
+title = "积分里程碑奖励"
+description = "本期累计积分达到 500 分时额外奖励 80 分，仅计算一次。"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">=", 500, 80]
+
+[[rule]]
+id = "PTS-800"
+domain = "points"
+version = "2026.12"
+title = "高阶积分奖励"
+description = "本期累计积分超过 800 分时额外奖励 120 分。"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">", 800, 120]
+
+[[rule]]
+id = "VIP-20"
+domain = "coupon"
+version = "A"
+title = "新会员首单券 · 渠道 A"
+description = "新会员首单满 20 元减 5 元，包含 20 元。"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">=", 2000, -500]
+
+[[rule]]
+id = "VIP-20"
+domain = "coupon"
+version = "B"
+title = "新会员首单券 · 渠道 B"
+description = "新会员首单超过 20 元减 5 元，不含 20 元。"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">", 2000, -500]
+
+[[rule]]
+id = "FEE-30"
+domain = "shipping"
+version = "2026.09"
+title = "小额配送费"
+description = "订单不超过 30 元时，需加收 2 元小额配送费。"
+from_date = 2026-09-01
+until = 2026-12-01
+condition = ["<=", 3000, 200]

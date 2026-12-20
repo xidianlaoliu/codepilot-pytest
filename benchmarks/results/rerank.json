@@ -1,0 +1,2510 @@
+{
+  "model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "summary": {
+    "n": 85,
+    "before_1": 42,
+    "after_1": 43,
+    "before_3": 60,
+    "after_3": 58,
+    "after_all3": 44,
+    "lost": 7,
+    "gained": 5,
+    "p50_ms": 245.04
+  },
+  "by_repo": {
+    "pytest-dev/pytest": {
+      "n": 19,
+      "before_1": 10,
+      "after_1": 11,
+      "before_3": 13,
+      "after_3": 13,
+      "after_all3": 11,
+      "lost": 3,
+      "gained": 3,
+      "p50_ms": 195.02
+    },
+    "pydata/xarray": {
+      "n": 22,
+      "before_1": 10,
+      "after_1": 7,
+      "before_3": 17,
+      "after_3": 15,
+      "after_all3": 10,
+      "lost": 2,
+      "gained": 0,
+      "p50_ms": 248.24
+    },
+    "sphinx-doc/sphinx": {
+      "n": 44,
+      "before_1": 22,
+      "after_1": 25,
+      "before_3": 30,
+      "after_3": 30,
+      "after_all3": 23,
+      "lost": 2,
+      "gained": 2,
+      "p50_ms": 256.51
+    }
+  },
+  "rows": [
+    {
+      "id": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/logging.py",
+        "src/_pytest/recwarn.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/debugging.py",
+        "src/_pytest/config/argparsing.py"
+      ],
+      "top5_after": [
+        "src/_pytest/logging.py",
+        "src/_pytest/debugging.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/recwarn.py",
+        "src/_pytest/config/argparsing.py"
+      ],
+      "logits": [
+        0.3715,
+        -11.36227,
+        -6.05228,
+        -3.90894,
+        -11.48363
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 255.754
+    },
+    {
+      "id": "pytest-dev__pytest-10081",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/unittest.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/python.py",
+        "src/_pytest/python_api.py"
+      ],
+      "top5_after": [
+        "src/_pytest/unittest.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/python.py",
+        "src/_pytest/python_api.py"
+      ],
+      "logits": [
+        3.51722,
+        -0.78789,
+        -0.06413,
+        -4.05396,
+        -5.71728
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 404.558
+    },
+    {
+      "id": "pytest-dev__pytest-10356",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/python.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/mark/structures.py",
+        "src/_pytest/compat.py"
+      ],
+      "top5_after": [
+        "src/_pytest/mark/structures.py",
+        "src/_pytest/python.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/mark/__init__.py"
+      ],
+      "logits": [
+        -7.6461,
+        -8.72846,
+        -10.88829,
+        -7.01315,
+        -10.254
+      ],
+      "before": 4,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 296.029
+    },
+    {
+      "id": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/capture.py",
+        "src/_pytest/pastebin.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/_argcomplete.py",
+        "src/_pytest/assertion/util.py"
+      ],
+      "top5_after": [
+        "src/_pytest/capture.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/pastebin.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/_argcomplete.py"
+      ],
+      "logits": [
+        4.0288,
+        -3.94959,
+        -4.39486,
+        -6.09679,
+        -3.82011
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 195.017
+    },
+    {
+      "id": "pytest-dev__pytest-5631",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/python_api.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/terminal.py",
+        "src/_pytest/nodes.py",
+        "src/_pytest/monkeypatch.py"
+      ],
+      "top5_after": [
+        "src/_pytest/python_api.py",
+        "src/_pytest/nodes.py",
+        "src/_pytest/monkeypatch.py",
+        "src/_pytest/terminal.py",
+        "src/_pytest/compat.py"
+      ],
+      "logits": [
+        -2.0085,
+        -10.24021,
+        -9.51423,
+        -5.12062,
+        -6.74223
+      ],
+      "before": 2,
+      "after": 5,
+      "all3": false,
+      "elapsed_ms": 204.678
+    },
+    {
+      "id": "pytest-dev__pytest-5787",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/_code/code.py",
+        "src/_pytest/_argcomplete.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/config/exceptions.py"
+      ],
+      "top5_after": [
+        "src/_pytest/_code/code.py",
+        "src/_pytest/config/exceptions.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/_argcomplete.py"
+      ],
+      "logits": [
+        1.45542,
+        -11.33506,
+        -10.93709,
+        -10.51713,
+        -6.18872
+      ],
+      "before": 3,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 175.945
+    },
+    {
+      "id": "pytest-dev__pytest-5809",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/pastebin.py",
+        "src/_pytest/recwarn.py",
+        "src/_pytest/assertion/rewrite.py",
+        "src/_pytest/python_api.py",
+        "src/_pytest/unittest.py"
+      ],
+      "top5_after": [
+        "src/_pytest/pastebin.py",
+        "src/_pytest/assertion/rewrite.py",
+        "src/_pytest/python_api.py",
+        "src/_pytest/recwarn.py",
+        "src/_pytest/unittest.py"
+      ],
+      "logits": [
+        3.73554,
+        -9.43415,
+        -7.77797,
+        -8.10074,
+        -11.14467
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 193.027
+    },
+    {
+      "id": "pytest-dev__pytest-5840",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/pathlib.py",
+        "src/_pytest/capture.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/helpconfig.py",
+        "src/_pytest/hookspec.py"
+      ],
+      "top5_after": [
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/capture.py",
+        "src/_pytest/helpconfig.py",
+        "src/_pytest/pathlib.py"
+      ],
+      "logits": [
+        -9.85985,
+        -4.7308,
+        2.03998,
+        -5.74899,
+        -3.08774
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 193.523
+    },
+    {
+      "id": "pytest-dev__pytest-6197",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/pytester.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/mark/legacy.py",
+        "src/_pytest/python.py",
+        "src/_pytest/cacheprovider.py"
+      ],
+      "top5_after": [
+        "src/_pytest/pytester.py",
+        "src/_pytest/python.py",
+        "src/_pytest/cacheprovider.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/mark/legacy.py"
+      ],
+      "logits": [
+        0.16585,
+        -4.75382,
+        -6.88144,
+        0.02407,
+        -2.63922
+      ],
+      "before": 4,
+      "after": 2,
+      "all3": true,
+      "elapsed_ms": 205.623
+    },
+    {
+      "id": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/compat.py",
+        "src/_pytest/assertion/truncate.py",
+        "src/_pytest/helpconfig.py",
+        "src/_pytest/assertion/__init__.py",
+        "src/_pytest/reports.py"
+      ],
+      "top5_after": [
+        "src/_pytest/reports.py",
+        "src/_pytest/assertion/__init__.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/assertion/truncate.py",
+        "src/_pytest/helpconfig.py"
+      ],
+      "logits": [
+        -8.97003,
+        -9.5176,
+        -9.87217,
+        -6.07101,
+        -2.24109
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 158.171
+    },
+    {
+      "id": "pytest-dev__pytest-7205",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/python.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/setuponly.py",
+        "src/_pytest/pastebin.py"
+      ],
+      "top5_after": [
+        "src/_pytest/setuponly.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/python.py",
+        "src/_pytest/pastebin.py",
+        "src/_pytest/compat.py"
+      ],
+      "logits": [
+        -10.20334,
+        -11.18327,
+        -6.29492,
+        -1.45802,
+        -10.49329
+      ],
+      "before": 4,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 193.157
+    },
+    {
+      "id": "pytest-dev__pytest-7236",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/unittest.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/junitxml.py",
+        "src/_pytest/runner.py"
+      ],
+      "top5_after": [
+        "src/_pytest/unittest.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/runner.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/junitxml.py"
+      ],
+      "logits": [
+        4.84345,
+        -4.24721,
+        -0.69354,
+        -6.27546,
+        -0.7928
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 217.498
+    },
+    {
+      "id": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/faulthandler.py",
+        "src/_pytest/terminal.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/assertion/truncate.py"
+      ],
+      "top5_after": [
+        "src/_pytest/faulthandler.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/terminal.py",
+        "src/_pytest/assertion/truncate.py"
+      ],
+      "logits": [
+        -1.22655,
+        -6.09274,
+        -5.75075,
+        -5.18215,
+        -7.35721
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 234.414
+    },
+    {
+      "id": "pytest-dev__pytest-7432",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/skipping.py",
+        "src/_pytest/stepwise.py",
+        "src/_pytest/terminal.py",
+        "src/_pytest/unittest.py",
+        "src/_pytest/nodes.py"
+      ],
+      "top5_after": [
+        "src/_pytest/skipping.py",
+        "src/_pytest/stepwise.py",
+        "src/_pytest/unittest.py",
+        "src/_pytest/nodes.py",
+        "src/_pytest/terminal.py"
+      ],
+      "logits": [
+        2.69036,
+        1.19661,
+        -6.22264,
+        0.96431,
+        -5.30271
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 245.631
+    },
+    {
+      "id": "pytest-dev__pytest-7490",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/nodes.py",
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/_code/code.py",
+        "src/_pytest/outcomes.py",
+        "src/_pytest/tmpdir.py"
+      ],
+      "top5_after": [
+        "src/_pytest/outcomes.py",
+        "src/_pytest/_code/code.py",
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/nodes.py",
+        "src/_pytest/tmpdir.py"
+      ],
+      "logits": [
+        -7.42867,
+        -4.72443,
+        -2.39308,
+        1.40993,
+        -9.67691
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 192.135
+    },
+    {
+      "id": "pytest-dev__pytest-7521",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/capture.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/pytester.py"
+      ],
+      "top5_after": [
+        "src/_pytest/capture.py",
+        "src/_pytest/pytester.py",
+        "src/_pytest/pathlib.py"
+      ],
+      "logits": [
+        0.33104,
+        -5.6115,
+        -3.11279
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 130.284
+    },
+    {
+      "id": "pytest-dev__pytest-7571",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/logging.py",
+        "src/_pytest/pytester.py",
+        "src/_pytest/junitxml.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/capture.py"
+      ],
+      "top5_after": [
+        "src/_pytest/logging.py",
+        "src/_pytest/pytester.py",
+        "src/_pytest/junitxml.py",
+        "src/_pytest/reports.py",
+        "src/_pytest/capture.py"
+      ],
+      "logits": [
+        0.96489,
+        -3.85903,
+        -8.21559,
+        -8.46396,
+        -11.42459
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 172.071
+    },
+    {
+      "id": "pytest-dev__pytest-7982",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/cacheprovider.py",
+        "src/_pytest/main.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/config/__init__.py"
+      ],
+      "top5_after": [
+        "src/_pytest/hookspec.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/main.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/cacheprovider.py"
+      ],
+      "logits": [
+        -4.62417,
+        -2.78694,
+        -4.43793,
+        0.30017,
+        -0.921
+      ],
+      "before": 3,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 191.233
+    },
+    {
+      "id": "pytest-dev__pytest-8399",
+      "repo": "pytest-dev/pytest",
+      "top5_before": [
+        "src/_pytest/unittest.py",
+        "src/_pytest/deprecated.py",
+        "src/_pytest/runner.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/cacheprovider.py"
+      ],
+      "top5_after": [
+        "src/_pytest/deprecated.py",
+        "src/_pytest/unittest.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/cacheprovider.py",
+        "src/_pytest/runner.py"
+      ],
+      "logits": [
+        -5.51611,
+        -4.96713,
+        -11.03204,
+        -9.30485,
+        -10.1197
+      ],
+      "before": 1,
+      "after": 2,
+      "all3": false,
+      "elapsed_ms": 231.58
+    },
+    {
+      "id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/indexing.py",
+        "xarray/core/utils.py",
+        "xarray/core/variable.py",
+        "xarray/coding/variables.py",
+        "xarray/backends/lru_cache.py"
+      ],
+      "top5_after": [
+        "xarray/core/utils.py",
+        "xarray/coding/variables.py",
+        "xarray/core/variable.py",
+        "xarray/backends/lru_cache.py",
+        "xarray/core/indexing.py"
+      ],
+      "logits": [
+        -8.02871,
+        -1.88294,
+        -3.64735,
+        -3.55703,
+        -4.18342
+      ],
+      "before": 3,
+      "after": 3,
+      "all3": true,
+      "elapsed_ms": 225.604
+    },
+    {
+      "id": "pydata__xarray-3095",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/coding/strings.py",
+        "xarray/core/variable.py",
+        "xarray/backends/zarr.py",
+        "xarray/core/dataset.py",
+        "xarray/core/groupby.py"
+      ],
+      "top5_after": [
+        "xarray/core/variable.py",
+        "xarray/core/dataset.py",
+        "xarray/coding/strings.py",
+        "xarray/core/groupby.py",
+        "xarray/backends/zarr.py"
+      ],
+      "logits": [
+        -5.53393,
+        3.3192,
+        -7.95797,
+        0.83441,
+        -5.8806
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 228.114
+    },
+    {
+      "id": "pydata__xarray-3151",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/combine.py",
+        "xarray/backends/api.py",
+        "xarray/core/merge.py",
+        "xarray/core/groupby.py",
+        "xarray/coding/cftimeindex.py"
+      ],
+      "top5_after": [
+        "xarray/core/combine.py",
+        "xarray/backends/api.py",
+        "xarray/core/groupby.py",
+        "xarray/core/merge.py",
+        "xarray/coding/cftimeindex.py"
+      ],
+      "logits": [
+        5.55599,
+        3.77814,
+        0.36894,
+        2.17795,
+        -4.23853
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 207.225
+    },
+    {
+      "id": "pydata__xarray-3305",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/groupby.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py",
+        "xarray/core/options.py"
+      ],
+      "top5_after": [
+        "xarray/core/groupby.py",
+        "xarray/core/options.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py"
+      ],
+      "logits": [
+        0.98361,
+        0.24127,
+        -0.17914,
+        -1.8476,
+        0.89011
+      ],
+      "before": 2,
+      "after": 3,
+      "all3": false,
+      "elapsed_ms": 233.946
+    },
+    {
+      "id": "pydata__xarray-3677",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/merge.py",
+        "xarray/core/combine.py",
+        "xarray/core/alignment.py",
+        "xarray/core/indexing.py",
+        "xarray/core/computation.py"
+      ],
+      "top5_after": [
+        "xarray/core/combine.py",
+        "xarray/core/computation.py",
+        "xarray/core/merge.py",
+        "xarray/core/alignment.py",
+        "xarray/core/indexing.py"
+      ],
+      "logits": [
+        0.26413,
+        5.98261,
+        -0.80578,
+        -6.10526,
+        0.72867
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 236.47
+    },
+    {
+      "id": "pydata__xarray-3993",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/dataset.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/merge.py",
+        "xarray/core/computation.py",
+        "xarray/core/common.py"
+      ],
+      "top5_after": [
+        "xarray/core/dataarray.py",
+        "xarray/core/merge.py",
+        "xarray/core/common.py",
+        "xarray/core/dataset.py",
+        "xarray/core/computation.py"
+      ],
+      "logits": [
+        -2.74859,
+        2.43845,
+        -1.34222,
+        -2.78658,
+        -2.21768
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 228.137
+    },
+    {
+      "id": "pydata__xarray-4075",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/weighted.py",
+        "xarray/core/common.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/rolling_exp.py",
+        "xarray/core/dataset.py"
+      ],
+      "top5_after": [
+        "xarray/core/weighted.py",
+        "xarray/core/common.py",
+        "xarray/core/rolling_exp.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py"
+      ],
+      "logits": [
+        0.03234,
+        -8.49403,
+        -10.98957,
+        -9.83489,
+        -11.22634
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 206.327
+    },
+    {
+      "id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/dataarray.py",
+        "xarray/core/accessor_str.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataset.py",
+        "xarray/coding/times.py"
+      ],
+      "top5_after": [
+        "xarray/core/dataset.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/variable.py",
+        "xarray/core/accessor_str.py",
+        "xarray/coding/times.py"
+      ],
+      "logits": [
+        0.26479,
+        -8.97509,
+        -7.42541,
+        3.61623,
+        -11.14595
+      ],
+      "before": 1,
+      "after": 2,
+      "all3": true,
+      "elapsed_ms": 303.011
+    },
+    {
+      "id": "pydata__xarray-4356",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/nanops.py",
+        "xarray/core/rolling.py",
+        "xarray/core/ops.py",
+        "xarray/core/duck_array_ops.py",
+        "xarray/core/dask_array_ops.py"
+      ],
+      "top5_after": [
+        "xarray/core/nanops.py",
+        "xarray/core/duck_array_ops.py",
+        "xarray/core/rolling.py",
+        "xarray/core/ops.py",
+        "xarray/core/dask_array_ops.py"
+      ],
+      "logits": [
+        6.69732,
+        -0.01344,
+        -0.89453,
+        0.0525,
+        -9.72581
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 199.429
+    },
+    {
+      "id": "pydata__xarray-4629",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/merge.py",
+        "xarray/core/concat.py",
+        "xarray/core/combine.py",
+        "xarray/backends/api.py",
+        "xarray/__init__.py"
+      ],
+      "top5_after": [
+        "xarray/core/concat.py",
+        "xarray/core/combine.py",
+        "xarray/core/merge.py",
+        "xarray/backends/api.py",
+        "xarray/__init__.py"
+      ],
+      "logits": [
+        2.71983,
+        6.0568,
+        5.76978,
+        -0.07945,
+        -4.70153
+      ],
+      "before": 1,
+      "after": 3,
+      "all3": true,
+      "elapsed_ms": 247.464
+    },
+    {
+      "id": "pydata__xarray-4687",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/parallel.py",
+        "xarray/core/resample_cftime.py",
+        "xarray/core/indexes.py",
+        "xarray/core/indexing.py",
+        "xarray/core/computation.py"
+      ],
+      "top5_after": [
+        "xarray/core/indexes.py",
+        "xarray/core/parallel.py",
+        "xarray/core/resample_cftime.py",
+        "xarray/core/computation.py",
+        "xarray/core/indexing.py"
+      ],
+      "logits": [
+        -5.51712,
+        -6.76493,
+        -4.36006,
+        -10.99039,
+        -7.28395
+      ],
+      "before": 5,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 208.022
+    },
+    {
+      "id": "pydata__xarray-4695",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/dataarray.py",
+        "xarray/plot/facetgrid.py",
+        "xarray/core/dataset.py",
+        "xarray/coding/cftimeindex.py",
+        "xarray/core/indexing.py"
+      ],
+      "top5_after": [
+        "xarray/coding/cftimeindex.py",
+        "xarray/core/indexing.py",
+        "xarray/core/dataarray.py",
+        "xarray/plot/facetgrid.py",
+        "xarray/core/dataset.py"
+      ],
+      "logits": [
+        -6.0421,
+        -6.2834,
+        -6.35316,
+        -5.61981,
+        -5.84171
+      ],
+      "before": 1,
+      "after": 3,
+      "all3": true,
+      "elapsed_ms": 257.455
+    },
+    {
+      "id": "pydata__xarray-4966",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/backends/api.py",
+        "xarray/backends/pydap_.py",
+        "xarray/coding/variables.py",
+        "xarray/conventions.py",
+        "xarray/backends/apiv2.py"
+      ],
+      "top5_after": [
+        "xarray/backends/api.py",
+        "xarray/backends/pydap_.py",
+        "xarray/backends/apiv2.py",
+        "xarray/coding/variables.py",
+        "xarray/conventions.py"
+      ],
+      "logits": [
+        -2.28612,
+        -3.18368,
+        -10.46612,
+        -11.27234,
+        -5.71067
+      ],
+      "before": 3,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 249.009
+    },
+    {
+      "id": "pydata__xarray-6461",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/common.py",
+        "xarray/core/computation.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataset.py"
+      ],
+      "top5_after": [
+        "xarray/core/computation.py",
+        "xarray/core/variable.py",
+        "xarray/core/common.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py"
+      ],
+      "logits": [
+        0.51975,
+        5.23855,
+        -0.05541,
+        2.67369,
+        -2.50349
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 283.114
+    },
+    {
+      "id": "pydata__xarray-6599",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/computation.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/dataset.py",
+        "xarray/core/alignment.py",
+        "xarray/core/common.py"
+      ],
+      "top5_after": [
+        "xarray/core/dataset.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/alignment.py",
+        "xarray/core/computation.py",
+        "xarray/core/common.py"
+      ],
+      "logits": [
+        -10.52096,
+        -6.84595,
+        0.07015,
+        -7.47904,
+        -10.78716
+      ],
+      "before": 1,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 304.726
+    },
+    {
+      "id": "pydata__xarray-6721",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/backends/api.py",
+        "xarray/core/dataset.py",
+        "xarray/core/indexing.py",
+        "xarray/backends/zarr.py",
+        "xarray/__init__.py"
+      ],
+      "top5_after": [
+        "xarray/backends/api.py",
+        "xarray/core/dataset.py",
+        "xarray/core/indexing.py",
+        "xarray/backends/zarr.py",
+        "xarray/__init__.py"
+      ],
+      "logits": [
+        3.81106,
+        0.07453,
+        -0.05129,
+        -0.42901,
+        -2.56723
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 357.054
+    },
+    {
+      "id": "pydata__xarray-6744",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/rolling.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/variable.py",
+        "xarray/util/generate_reductions.py",
+        "xarray/plot/plot.py"
+      ],
+      "top5_after": [
+        "xarray/core/dataarray.py",
+        "xarray/plot/plot.py",
+        "xarray/core/rolling.py",
+        "xarray/core/variable.py",
+        "xarray/util/generate_reductions.py"
+      ],
+      "logits": [
+        -4.45047,
+        -0.63284,
+        -6.33996,
+        -6.67322,
+        -2.59213
+      ],
+      "before": 1,
+      "after": 3,
+      "all3": true,
+      "elapsed_ms": 259.68
+    },
+    {
+      "id": "pydata__xarray-6938",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/dataset.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/groupby.py",
+        "xarray/core/common.py",
+        "xarray/core/coordinates.py"
+      ],
+      "top5_after": [
+        "xarray/core/common.py",
+        "xarray/core/dataset.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/coordinates.py",
+        "xarray/core/groupby.py"
+      ],
+      "logits": [
+        1.53408,
+        1.29114,
+        -2.63129,
+        2.05719,
+        0.46648
+      ],
+      "before": 1,
+      "after": 2,
+      "all3": false,
+      "elapsed_ms": 291.98
+    },
+    {
+      "id": "pydata__xarray-6992",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/coordinates.py",
+        "xarray/core/dataset.py",
+        "xarray/core/merge.py",
+        "xarray/core/indexes.py",
+        "xarray/conventions.py"
+      ],
+      "top5_after": [
+        "xarray/core/coordinates.py",
+        "xarray/core/dataset.py",
+        "xarray/core/merge.py",
+        "xarray/core/indexes.py",
+        "xarray/conventions.py"
+      ],
+      "logits": [
+        1.43403,
+        1.00477,
+        -0.06339,
+        -0.10815,
+        -1.88695
+      ],
+      "before": 2,
+      "after": 2,
+      "all3": false,
+      "elapsed_ms": 211.975
+    },
+    {
+      "id": "pydata__xarray-7229",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/common.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/missing.py",
+        "xarray/core/groupby.py",
+        "xarray/core/dataset.py"
+      ],
+      "top5_after": [
+        "xarray/core/dataset.py",
+        "xarray/core/groupby.py",
+        "xarray/core/common.py",
+        "xarray/core/missing.py",
+        "xarray/core/dataarray.py"
+      ],
+      "logits": [
+        3.58799,
+        -2.16849,
+        2.48988,
+        3.66211,
+        4.08294
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 315.477
+    },
+    {
+      "id": "pydata__xarray-7233",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/core/dataarray.py",
+        "xarray/core/rolling.py",
+        "xarray/core/dataset.py",
+        "xarray/core/variable.py",
+        "xarray/core/missing.py"
+      ],
+      "top5_after": [
+        "xarray/core/rolling.py",
+        "xarray/core/missing.py",
+        "xarray/core/dataarray.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataset.py"
+      ],
+      "logits": [
+        -6.55128,
+        0.1145,
+        -9.36493,
+        -7.69256,
+        -5.84726
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 255.839
+    },
+    {
+      "id": "pydata__xarray-7393",
+      "repo": "pydata/xarray",
+      "top5_before": [
+        "xarray/backends/netcdf3.py",
+        "xarray/core/common.py",
+        "xarray/core/dataset.py",
+        "xarray/core/variable.py",
+        "xarray/core/groupby.py"
+      ],
+      "top5_after": [
+        "xarray/backends/netcdf3.py",
+        "xarray/core/common.py",
+        "xarray/core/variable.py",
+        "xarray/core/dataset.py",
+        "xarray/core/groupby.py"
+      ],
+      "logits": [
+        1.1392,
+        -1.87516,
+        -2.54102,
+        -2.34337,
+        -10.00006
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 288.953
+    },
+    {
+      "id": "sphinx-doc__sphinx-10323",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/directives/code.py",
+        "sphinx/ext/doctest.py",
+        "sphinx/domains/std.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/pycode/parser.py"
+      ],
+      "top5_after": [
+        "sphinx/directives/code.py",
+        "sphinx/domains/std.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/pycode/parser.py",
+        "sphinx/ext/doctest.py"
+      ],
+      "logits": [
+        -4.62959,
+        -10.5362,
+        -5.67267,
+        -9.12941,
+        -9.21701
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 259.098
+    },
+    {
+      "id": "sphinx-doc__sphinx-10435",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/writers/latex.py",
+        "sphinx/builders/latex/__init__.py",
+        "sphinx/util/texescape.py",
+        "sphinx/ext/graphviz.py",
+        "sphinx/ext/inheritance_diagram.py"
+      ],
+      "top5_after": [
+        "sphinx/util/texescape.py",
+        "sphinx/writers/latex.py",
+        "sphinx/builders/latex/__init__.py",
+        "sphinx/ext/graphviz.py",
+        "sphinx/ext/inheritance_diagram.py"
+      ],
+      "logits": [
+        -5.38714,
+        -6.12708,
+        -2.20278,
+        -6.80473,
+        -7.2842
+      ],
+      "before": 1,
+      "after": 2,
+      "all3": true,
+      "elapsed_ms": 258.689
+    },
+    {
+      "id": "sphinx-doc__sphinx-10449",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "logits": [
+        0.46829,
+        1.72178,
+        -6.48257,
+        -5.04375,
+        -8.78286
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 399.856
+    },
+    {
+      "id": "sphinx-doc__sphinx-10466",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/gettext.py",
+        "sphinx/domains/math.py",
+        "sphinx/util/docfields.py",
+        "sphinx/domains/c.py",
+        "sphinx/domains/std.py"
+      ],
+      "top5_after": [
+        "sphinx/builders/gettext.py",
+        "sphinx/domains/std.py",
+        "sphinx/util/docfields.py",
+        "sphinx/domains/math.py",
+        "sphinx/domains/c.py"
+      ],
+      "logits": [
+        -9.86597,
+        -11.35742,
+        -11.26961,
+        -11.35919,
+        -11.26105
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 198.519
+    },
+    {
+      "id": "sphinx-doc__sphinx-10614",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/inheritance_diagram.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/ext/graphviz.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/imgmath.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/inheritance_diagram.py",
+        "sphinx/ext/graphviz.py",
+        "sphinx/ext/imgmath.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "logits": [
+        1.24601,
+        -9.96503,
+        -3.88585,
+        -11.27217,
+        -7.32871
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 229.637
+    },
+    {
+      "id": "sphinx-doc__sphinx-10673",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/html/__init__.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/domains/std.py",
+        "sphinx/environment/adapters/toctree.py",
+        "sphinx/directives/other.py"
+      ],
+      "top5_after": [
+        "sphinx/environment/adapters/toctree.py",
+        "sphinx/domains/std.py",
+        "sphinx/directives/other.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/builders/html/__init__.py"
+      ],
+      "logits": [
+        -6.41117,
+        -6.36895,
+        2.94745,
+        4.35045,
+        0.06536
+      ],
+      "before": 4,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 239.36
+    },
+    {
+      "id": "sphinx-doc__sphinx-11445",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/rst.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/parsers.py",
+        "sphinx/writers/texinfo.py",
+        "sphinx/config.py"
+      ],
+      "top5_after": [
+        "sphinx/util/rst.py",
+        "sphinx/parsers.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/config.py",
+        "sphinx/writers/texinfo.py"
+      ],
+      "logits": [
+        -5.0683,
+        -6.5935,
+        -6.54067,
+        -10.07804,
+        -8.35087
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 318.372
+    },
+    {
+      "id": "sphinx-doc__sphinx-11510",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/application.py",
+        "sphinx/builders/html/__init__.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/todo.py",
+        "sphinx/builders/_epub_base.py"
+      ],
+      "top5_after": [
+        "sphinx/application.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/builders/html/__init__.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/ext/todo.py"
+      ],
+      "logits": [
+        -7.50697,
+        -10.44232,
+        -9.70073,
+        -11.11983,
+        -10.55287
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 210.892
+    },
+    {
+      "id": "sphinx-doc__sphinx-7440",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/domains/std.py",
+        "sphinx/writers/html5.py",
+        "sphinx/writers/html.py",
+        "sphinx/writers/text.py",
+        "sphinx/transforms/i18n.py"
+      ],
+      "top5_after": [
+        "sphinx/domains/std.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/writers/html.py",
+        "sphinx/writers/html5.py",
+        "sphinx/writers/text.py"
+      ],
+      "logits": [
+        -5.29482,
+        -10.84786,
+        -10.29504,
+        -11.38748,
+        -9.57758
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 189.786
+    },
+    {
+      "id": "sphinx-doc__sphinx-7454",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/autodoc/directive.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/ext/autodoc/directive.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "logits": [
+        -4.00706,
+        -3.34377,
+        -5.08609,
+        -9.43147,
+        -8.48796
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 263.565
+    },
+    {
+      "id": "sphinx-doc__sphinx-7462",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/inspect.py",
+        "sphinx/writers/texinfo.py",
+        "sphinx/domains/python.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/util/inspect.py",
+        "sphinx/domains/python.py",
+        "sphinx/writers/texinfo.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "logits": [
+        1.1095,
+        -2.84226,
+        -2.5488,
+        -5.48596,
+        -9.00828
+      ],
+      "before": 3,
+      "after": 2,
+      "all3": false,
+      "elapsed_ms": 249.855
+    },
+    {
+      "id": "sphinx-doc__sphinx-7590",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/cfamily.py",
+        "sphinx/testing/util.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/builders/latex/theming.py"
+      ],
+      "top5_after": [
+        "sphinx/util/cfamily.py",
+        "sphinx/builders/latex/theming.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/testing/util.py"
+      ],
+      "logits": [
+        -4.64623,
+        -10.35666,
+        -9.4228,
+        -9.92561,
+        -7.69878
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 209.225
+    },
+    {
+      "id": "sphinx-doc__sphinx-7748",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autodoc/type_comment.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autodoc/type_comment.py"
+      ],
+      "logits": [
+        0.21772,
+        -0.91263,
+        -3.17148,
+        -6.62345,
+        -1.12327
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 218.479
+    },
+    {
+      "id": "sphinx-doc__sphinx-7757",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/inspect.py",
+        "sphinx/domains/python.py",
+        "sphinx/ext/autodoc/type_comment.py",
+        "sphinx/testing/fixtures.py",
+        "sphinx/cmd/build.py"
+      ],
+      "top5_after": [
+        "sphinx/util/inspect.py",
+        "sphinx/domains/python.py",
+        "sphinx/cmd/build.py",
+        "sphinx/ext/autodoc/type_comment.py",
+        "sphinx/testing/fixtures.py"
+      ],
+      "logits": [
+        -2.77792,
+        -5.615,
+        -9.54838,
+        -11.12303,
+        -8.26
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 313.983
+    },
+    {
+      "id": "sphinx-doc__sphinx-7889",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/pycode/ast.py",
+        "sphinx/application.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/pycode/ast.py",
+        "sphinx/application.py"
+      ],
+      "logits": [
+        -1.58359,
+        -4.09569,
+        -4.38053,
+        -7.24112,
+        -8.95046
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 209.872
+    },
+    {
+      "id": "sphinx-doc__sphinx-7910",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/inspect.py",
+        "sphinx/builders/html/__init__.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/builders/text.py"
+      ],
+      "top5_after": [
+        "sphinx/util/inspect.py",
+        "sphinx/builders/text.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/builders/html/__init__.py"
+      ],
+      "logits": [
+        -3.27266,
+        -8.36968,
+        -4.5488,
+        -8.13789,
+        -4.02738
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 214.974
+    },
+    {
+      "id": "sphinx-doc__sphinx-7985",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/ext/intersphinx.py",
+        "sphinx/roles.py",
+        "sphinx/domains/c.py",
+        "sphinx/cmd/make_mode.py"
+      ],
+      "top5_after": [
+        "sphinx/cmd/make_mode.py",
+        "sphinx/builders/linkcheck.py",
+        "sphinx/ext/intersphinx.py",
+        "sphinx/roles.py",
+        "sphinx/domains/c.py"
+      ],
+      "logits": [
+        -7.24199,
+        -10.31951,
+        -11.17262,
+        -11.23802,
+        -6.02168
+      ],
+      "before": 1,
+      "after": 2,
+      "all3": true,
+      "elapsed_ms": 354.144
+    },
+    {
+      "id": "sphinx-doc__sphinx-8035",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/directive.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/ext/autodoc/importer.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/ext/autodoc/directive.py",
+        "sphinx/ext/autodoc/importer.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "logits": [
+        -5.98001,
+        -1.13168,
+        -2.67635,
+        -1.69896,
+        -5.92327
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 189.358
+    },
+    {
+      "id": "sphinx-doc__sphinx-8056",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "logits": [
+        -6.43157,
+        -8.06637,
+        -10.33905,
+        -3.64606,
+        -8.20919
+      ],
+      "before": 4,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 260.22
+    },
+    {
+      "id": "sphinx-doc__sphinx-8120",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/locale/__init__.py",
+        "sphinx/util/i18n.py",
+        "sphinx/builders/html/__init__.py",
+        "sphinx/builders/gettext.py",
+        "sphinx/addnodes.py"
+      ],
+      "top5_after": [
+        "sphinx/locale/__init__.py",
+        "sphinx/util/i18n.py",
+        "sphinx/builders/gettext.py",
+        "sphinx/addnodes.py",
+        "sphinx/builders/html/__init__.py"
+      ],
+      "logits": [
+        5.60337,
+        4.58798,
+        0.13055,
+        2.1209,
+        0.28861
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 249.28
+    },
+    {
+      "id": "sphinx-doc__sphinx-8265",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/util/inspect.py",
+        "sphinx/pycode/parser.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/pycode/parser.py",
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "logits": [
+        -3.31652,
+        -10.73456,
+        -5.32988,
+        -3.79465,
+        -8.5373
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 265.856
+    },
+    {
+      "id": "sphinx-doc__sphinx-8269",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/cmd/build.py",
+        "sphinx/roles.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/util/docutils.py"
+      ],
+      "top5_after": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/util/docutils.py",
+        "sphinx/roles.py",
+        "sphinx/cmd/build.py"
+      ],
+      "logits": [
+        0.547,
+        -11.40678,
+        -11.22223,
+        -11.00399,
+        -11.08539
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 354.527
+    },
+    {
+      "id": "sphinx-doc__sphinx-8459",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/util/inspect.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "logits": [
+        2.31227,
+        -0.23155,
+        -10.69986,
+        -7.72344,
+        -7.5362
+      ],
+      "before": 2,
+      "after": 2,
+      "all3": true,
+      "elapsed_ms": 256.994
+    },
+    {
+      "id": "sphinx-doc__sphinx-8475",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/domains/python.py",
+        "sphinx/search/__init__.py",
+        "sphinx/domains/c.py"
+      ],
+      "top5_after": [
+        "sphinx/builders/linkcheck.py",
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/domains/python.py",
+        "sphinx/search/__init__.py",
+        "sphinx/domains/c.py"
+      ],
+      "logits": [
+        -9.4852,
+        -9.98264,
+        -11.09915,
+        -11.20181,
+        -11.27064
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 289.514
+    },
+    {
+      "id": "sphinx-doc__sphinx-8548",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/ext/autodoc/directive.py",
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autodoc/directive.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autosummary/generate.py"
+      ],
+      "logits": [
+        1.0817,
+        0.24346,
+        -5.21371,
+        -0.76982,
+        -4.60984
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 298.904
+    },
+    {
+      "id": "sphinx-doc__sphinx-8551",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/util/docutils.py",
+        "sphinx/domains/c.py",
+        "sphinx/domains/cpp.py",
+        "sphinx/util/rst.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/util/docutils.py",
+        "sphinx/domains/c.py",
+        "sphinx/util/rst.py",
+        "sphinx/domains/cpp.py"
+      ],
+      "logits": [
+        -5.94539,
+        -9.36727,
+        -10.66948,
+        -11.21809,
+        -11.1888
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 253.647
+    },
+    {
+      "id": "sphinx-doc__sphinx-8593",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/mock.py",
+        "sphinx/application.py",
+        "sphinx/util/nodes.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/mock.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/util/nodes.py",
+        "sphinx/application.py"
+      ],
+      "logits": [
+        -7.61066,
+        -3.41299,
+        -6.65952,
+        -11.36056,
+        -11.02305
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 245.038
+    },
+    {
+      "id": "sphinx-doc__sphinx-8595",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/autodoc/importer.py",
+        "sphinx/ext/autodoc/type_comment.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/__init__.py",
+        "sphinx/ext/autodoc/importer.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autodoc/type_comment.py"
+      ],
+      "logits": [
+        1.72194,
+        -5.38883,
+        1.05492,
+        -3.01927,
+        -8.67427
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 204.824
+    },
+    {
+      "id": "sphinx-doc__sphinx-8621",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/builders/html/transforms.py",
+        "sphinx/writers/latex.py",
+        "sphinx/ext/inheritance_diagram.py",
+        "sphinx/writers/texinfo.py",
+        "sphinx/util/jsdump.py"
+      ],
+      "top5_after": [
+        "sphinx/builders/html/transforms.py",
+        "sphinx/writers/latex.py",
+        "sphinx/ext/inheritance_diagram.py",
+        "sphinx/util/jsdump.py",
+        "sphinx/writers/texinfo.py"
+      ],
+      "logits": [
+        -4.55679,
+        -9.01681,
+        -10.03482,
+        -10.69729,
+        -10.04967
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 312.968
+    },
+    {
+      "id": "sphinx-doc__sphinx-8638",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/application.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/setup_command.py",
+        "sphinx/parsers.py",
+        "sphinx/environment/adapters/indexentries.py"
+      ],
+      "top5_after": [
+        "sphinx/parsers.py",
+        "sphinx/application.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/setup_command.py",
+        "sphinx/environment/adapters/indexentries.py"
+      ],
+      "logits": [
+        -7.64134,
+        -7.9865,
+        -8.38055,
+        -3.58832,
+        -10.8524
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 256.024
+    },
+    {
+      "id": "sphinx-doc__sphinx-8721",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/viewcode.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/builders/epub3.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/viewcode.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/builders/epub3.py"
+      ],
+      "logits": [
+        0.28811,
+        -6.34752,
+        -3.03167,
+        -3.71334,
+        -7.35893
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 269.435
+    },
+    {
+      "id": "sphinx-doc__sphinx-9229",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/transforms/i18n.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/locale/__init__.py",
+        "sphinx/util/nodes.py",
+        "sphinx/cmd/quickstart.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/locale/__init__.py",
+        "sphinx/transforms/i18n.py",
+        "sphinx/util/nodes.py",
+        "sphinx/cmd/quickstart.py"
+      ],
+      "logits": [
+        -8.75908,
+        -5.94746,
+        -7.45308,
+        -10.61674,
+        -10.74636
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 212.587
+    },
+    {
+      "id": "sphinx-doc__sphinx-9230",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/typing.py",
+        "sphinx/jinja2glue.py",
+        "sphinx/search/fr.py",
+        "sphinx/util/requests.py",
+        "sphinx/util/nodes.py"
+      ],
+      "top5_after": [
+        "sphinx/util/typing.py",
+        "sphinx/util/nodes.py",
+        "sphinx/jinja2glue.py",
+        "sphinx/search/fr.py",
+        "sphinx/util/requests.py"
+      ],
+      "logits": [
+        0.90128,
+        -3.63258,
+        -5.71455,
+        -9.06613,
+        -1.68216
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 166.354
+    },
+    {
+      "id": "sphinx-doc__sphinx-9258",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/imgmath.py",
+        "sphinx/domains/__init__.py",
+        "sphinx/builders/epub3.py",
+        "sphinx/addnodes.py",
+        "sphinx/testing/fixtures.py"
+      ],
+      "top5_after": [
+        "sphinx/builders/epub3.py",
+        "sphinx/domains/__init__.py",
+        "sphinx/testing/fixtures.py",
+        "sphinx/ext/imgmath.py",
+        "sphinx/addnodes.py"
+      ],
+      "logits": [
+        -10.94915,
+        -9.90686,
+        -8.73795,
+        -11.34573,
+        -10.94144
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 135.297
+    },
+    {
+      "id": "sphinx-doc__sphinx-9281",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/util/inspect.py",
+        "sphinx/domains/__init__.py",
+        "sphinx/config.py",
+        "sphinx/domains/c.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/domains/c.py",
+        "sphinx/config.py",
+        "sphinx/util/inspect.py",
+        "sphinx/domains/__init__.py"
+      ],
+      "logits": [
+        -1.47,
+        -7.05307,
+        -8.84583,
+        -5.26565,
+        -4.19901
+      ],
+      "before": 2,
+      "after": 4,
+      "all3": false,
+      "elapsed_ms": 349.418
+    },
+    {
+      "id": "sphinx-doc__sphinx-9320",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/cmd/quickstart.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/config.py",
+        "sphinx/util/__init__.py",
+        "sphinx/cmd/build.py"
+      ],
+      "top5_after": [
+        "sphinx/cmd/quickstart.py",
+        "sphinx/cmd/build.py",
+        "sphinx/ext/apidoc.py",
+        "sphinx/config.py",
+        "sphinx/util/__init__.py"
+      ],
+      "logits": [
+        3.73567,
+        -0.01505,
+        -1.17041,
+        -2.64058,
+        0.6656
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 231.423
+    },
+    {
+      "id": "sphinx-doc__sphinx-9367",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/domains/__init__.py",
+        "sphinx/cmd/quickstart.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/writers/latex.py",
+        "sphinx/application.py"
+      ],
+      "top5_after": [
+        "sphinx/writers/latex.py",
+        "sphinx/builders/_epub_base.py",
+        "sphinx/domains/__init__.py",
+        "sphinx/application.py",
+        "sphinx/cmd/quickstart.py"
+      ],
+      "logits": [
+        -10.55762,
+        -11.47246,
+        -10.43809,
+        -7.66404,
+        -10.6119
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 291.423
+    },
+    {
+      "id": "sphinx-doc__sphinx-9461",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/util/inspect.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/pycode/__init__.py",
+        "sphinx/util/docutils.py"
+      ],
+      "top5_after": [
+        "sphinx/util/inspect.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/util/docutils.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/pycode/__init__.py"
+      ],
+      "logits": [
+        -0.33918,
+        -0.95636,
+        -7.83952,
+        -10.76831,
+        -2.82122
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": false,
+      "elapsed_ms": 282.489
+    },
+    {
+      "id": "sphinx-doc__sphinx-9591",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/addnodes.py",
+        "sphinx/domains/python.py",
+        "sphinx/environment/__init__.py",
+        "sphinx/builders/latex/__init__.py",
+        "sphinx/util/docutils.py"
+      ],
+      "top5_after": [
+        "sphinx/domains/python.py",
+        "sphinx/util/docutils.py",
+        "sphinx/builders/latex/__init__.py",
+        "sphinx/addnodes.py",
+        "sphinx/environment/__init__.py"
+      ],
+      "logits": [
+        -10.95108,
+        -3.73635,
+        -11.17621,
+        -10.73645,
+        -9.85772
+      ],
+      "before": 2,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 191.624
+    },
+    {
+      "id": "sphinx-doc__sphinx-9602",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/config.py",
+        "sphinx/ext/doctest.py",
+        "sphinx/writers/latex.py",
+        "sphinx/writers/texinfo.py"
+      ],
+      "top5_after": [
+        "sphinx/transforms/post_transforms/__init__.py",
+        "sphinx/writers/latex.py",
+        "sphinx/config.py",
+        "sphinx/writers/texinfo.py",
+        "sphinx/ext/doctest.py"
+      ],
+      "logits": [
+        0.7468,
+        -2.26805,
+        -5.11409,
+        -2.20401,
+        -4.62412
+      ],
+      "before": null,
+      "after": null,
+      "all3": false,
+      "elapsed_ms": 326.517
+    },
+    {
+      "id": "sphinx-doc__sphinx-9658",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/ext/autodoc/mock.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/util/inspect.py",
+        "sphinx/ext/autodoc/mock.py",
+        "sphinx/ext/autosummary/generate.py",
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "logits": [
+        -5.28335,
+        -9.97219,
+        -7.03306,
+        -6.59782,
+        -11.32352
+      ],
+      "before": 3,
+      "after": 3,
+      "all3": true,
+      "elapsed_ms": 266.289
+    },
+    {
+      "id": "sphinx-doc__sphinx-9673",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "top5_after": [
+        "sphinx/ext/autodoc/typehints.py",
+        "sphinx/ext/napoleon/docstring.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/napoleon/__init__.py",
+        "sphinx/ext/autosummary/__init__.py"
+      ],
+      "logits": [
+        0.03994,
+        -4.54082,
+        -7.5021,
+        -0.66834,
+        -10.84993
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 330.735
+    },
+    {
+      "id": "sphinx-doc__sphinx-9698",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/domains/python.py",
+        "sphinx/domains/javascript.py",
+        "sphinx/util/docutils.py",
+        "sphinx/registry.py",
+        "sphinx/application.py"
+      ],
+      "top5_after": [
+        "sphinx/application.py",
+        "sphinx/domains/javascript.py",
+        "sphinx/util/docutils.py",
+        "sphinx/registry.py",
+        "sphinx/domains/python.py"
+      ],
+      "logits": [
+        -5.89678,
+        -2.14122,
+        -3.83238,
+        -4.57899,
+        0.36373
+      ],
+      "before": 1,
+      "after": 5,
+      "all3": false,
+      "elapsed_ms": 217.428
+    },
+    {
+      "id": "sphinx-doc__sphinx-9711",
+      "repo": "sphinx-doc/sphinx",
+      "top5_before": [
+        "sphinx/extension.py",
+        "sphinx/config.py",
+        "sphinx/locale/__init__.py",
+        "sphinx/application.py",
+        "sphinx/cmd/quickstart.py"
+      ],
+      "top5_after": [
+        "sphinx/extension.py",
+        "sphinx/application.py",
+        "sphinx/locale/__init__.py",
+        "sphinx/config.py",
+        "sphinx/cmd/quickstart.py"
+      ],
+      "logits": [
+        0.13563,
+        -8.37441,
+        -4.53444,
+        -0.58383,
+        -9.01476
+      ],
+      "before": 1,
+      "after": 1,
+      "all3": true,
+      "elapsed_ms": 310.001
+    }
+  ]
+}

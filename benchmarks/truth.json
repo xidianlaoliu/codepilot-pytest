@@ -1,0 +1,16 @@
+{
+  "coupon":"FIX_CODE",
+  "sparse":"FIX_CODE",
+  "stale-test":"REVIEW_TEST",
+  "conflict":"BLOCKED",
+  "shipping":"FIX_CODE",
+  "shipping-delta":"FIX_CODE",
+  "points":"FIX_CODE",
+  "strict":"FIX_CODE",
+  "member":"FIX_CODE",
+  "expired":"BLOCKED",
+  "missing":"BLOCKED",
+  "healthy":"PASSED",
+  "green-drift":"REVIEW_COVERAGE",
+  "both":"BLOCKED"
+}

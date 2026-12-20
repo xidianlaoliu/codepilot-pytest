@@ -1,0 +1,43 @@
+version = 1
+
+[[rule]]
+id = "SHIP-49"
+domain = "shipping"
+title = "普通配送"
+description = "未满 49 元加 6 元配送费，满 49 元免配送费。"
+version = "2026.12"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = ["<",4900,600]
+
+[[rule]]
+id = "FIRST-20"
+domain = "coupon"
+title = "首单优惠"
+description = "首单满 20 元减 5 元。"
+version = "2026.12"
+from_date = 2026-12-01
+until = 2027-01-01
+condition = [">=",2000,-500]
+
+[[target]]
+id = "standard"
+path = "examples/gate/pricing.py"
+function = "standard_delivery"
+title = "普通配送门槛"
+rule_id = "SHIP-49"
+domain = "shipping"
+as_of = 2026-12-16
+checks = [[4800,5400],[4900,4900],[5100,5100]]
+probes = [[4899,5499],[4901,4901]]
+
+[[target]]
+id = "welcome"
+path = "examples/gate/pricing.py"
+function = "first_order"
+title = "首单门槛"
+rule_id = "FIRST-20"
+domain = "coupon"
+as_of = 2026-12-16
+checks = [[1999,1999],[2000,1500],[2001,1501]]
+probes = [[0,0],[5500,5000]]

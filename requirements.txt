@@ -1,0 +1,7 @@
+python-dotenv>=1.0,<2
+pytest>=8.4,<10
+pydantic>=2.12,<3
+SQLAlchemy>=2.0,<2.2
+fastapi>=0.120,<1
+uvicorn>=0.35,<1
+httpx>=0.28,<1

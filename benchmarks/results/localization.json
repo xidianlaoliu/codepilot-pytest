@@ -1,0 +1,1301 @@
+{
+  "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "parquet_sha": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "repo": "pytest-dev/pytest",
+  "summary": {
+    "body_plain": {
+      "n": 19,
+      "hit1": 10,
+      "hit3": 14,
+      "hit5": 16,
+      "all3": 13,
+      "mrr": 0.6364
+    },
+    "body_symbols": {
+      "n": 19,
+      "hit1": 10,
+      "hit3": 13,
+      "hit5": 16,
+      "all3": 12,
+      "mrr": 0.6296
+    },
+    "title_plain": {
+      "n": 19,
+      "hit1": 10,
+      "hit3": 13,
+      "hit5": 16,
+      "all3": 12,
+      "mrr": 0.6351
+    },
+    "title_symbols": {
+      "n": 19,
+      "hit1": 10,
+      "hit3": 13,
+      "hit5": 16,
+      "all3": 12,
+      "mrr": 0.6351
+    },
+    "fusion": {
+      "n": 19,
+      "hit1": 11,
+      "hit3": 15,
+      "hit5": 15,
+      "all3": 14,
+      "mrr": 0.6957
+    }
+  },
+  "rows": [
+    {
+      "id": "pytest-dev__pytest-10051",
+      "commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "question_sha": "aebc62924cd187f9a7dc2e5c5cbb91b2916741003be5e8e0c2de7c7a4774c856",
+      "source_sha": "34f23641c2f7a78f0dfdd14d31867fd7d144572ec84567e56391257d820cc088",
+      "indexed": 66,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/logging.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/config/argparsing.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/config/argparsing.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/recwarn.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/argparsing.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/recwarn.py",
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/argparsing.py",
+          "src/_pytest/stash.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/config/argparsing.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pytester.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-10081",
+      "commit": "da9a2b584eb7a6c7e924b2621ed0ddaeca0a7bea",
+      "question_sha": "cf4cbbddde0a9a4e925c7467b4c49c287067a617e75f1112171827997a1ce7a1",
+      "source_sha": "68c78109f0defbe8693ad7805ef64b2b37e20e328d51060326e4e0009071bfa5",
+      "indexed": 66,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/unittest.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/python.py",
+          "src/_pytest/python_api.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/python.py",
+          "src/_pytest/python_api.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-10356",
+      "commit": "3c1534944cbd34e8a41bc9e76818018fadefc9a1",
+      "question_sha": "1b46e9389a80cd716c1e6177e35fce683fa38418331e866a995f42ef1e7b0af6",
+      "source_sha": "5742ce854b2b8e284dc59ff49d9369eed52c28e49a6804ec7aab638356aacc68",
+      "indexed": 66,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/mark/structures.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/nodes.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/mark/structures.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/nodes.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/mark/structures.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/mark/__init__.py",
+          "src/_pytest/mark/structures.py",
+          "src/_pytest/compat.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/mark/__init__.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/mark/structures.py",
+          "src/_pytest/compat.py"
+        ]
+      },
+      "fusion": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/mark/structures.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/mark/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-5262",
+      "commit": "58e6a09db49f34886ff13f3b7520dd0bcd7063cd",
+      "question_sha": "e6328b148269ae85d3ed7c16e31523b65c7c9880f958f6488af966aac42d10d3",
+      "source_sha": "76ce5e4e725ae94f7f62ad59caa97ee7265bf28b56ce7c1247c65e10b8f9a9e5",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/capture.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/fixtures.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/pastebin.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/_argcomplete.py",
+          "src/_pytest/assertion/util.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/pastebin.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/_argcomplete.py",
+          "src/_pytest/assertion/util.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/pastebin.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/junitxml.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-5631",
+      "commit": "cb828ebe70b4fa35cd5f9a7ee024272237eab351",
+      "question_sha": "d186e42bcb604b7be60d6d4d6d62b70283c8f1b339e1ebf956c96b9fdacbbfc4",
+      "source_sha": "d2da681c1de3a2e929d7b72616ec1de6ff05c964df805349f1c14b8a23fe072e",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/compat.py"
+      ],
+      "body_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python_api.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/nodes.py",
+          "src/_pytest/monkeypatch.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python_api.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/nodes.py",
+          "src/_pytest/monkeypatch.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/compat.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/python.py",
+          "src/_pytest/monkeypatch.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-5787",
+      "commit": "955e54221008aba577ecbaefa15679f6777d3bf8",
+      "question_sha": "b1426989337a811272c97ad496b348a8c77f5e51fc21173534d133b57839c862",
+      "source_sha": "fd48e8cd1b6b2c541d48da43455393fbbee6b9835c1a844f3ec57f0fde59ceef",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/reports.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "src/_pytest/_code/code.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/main.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/reports.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/_code/code.py",
+          "src/_pytest/main.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/terminal.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/_code/code.py",
+          "src/_pytest/_argcomplete.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/config/exceptions.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/_code/code.py",
+          "src/_pytest/_argcomplete.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/runner.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/_code/code.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/_argcomplete.py",
+          "src/_pytest/main.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-5809",
+      "commit": "8aba863a634f40560e25055d179220f0eefabe9a",
+      "question_sha": "e3596882d416093976811d727467d1253ed7f7546aa691b43fb12a5a642e776c",
+      "source_sha": "4891747f10b214bcb1419ab9d0d3c8be292af8f9b6869b9073170cd279b91e41",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/pastebin.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pastebin.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pastebin.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pastebin.py",
+          "src/_pytest/recwarn.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/unittest.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pastebin.py",
+          "src/_pytest/recwarn.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/python_api.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pastebin.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/python_api.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-5840",
+      "commit": "73c5b7f4b11a81e971f7d1bb18072e06a87060f4",
+      "question_sha": "a16054fe96bb07f9ed11785f73bb708af363a935557436fbb9821aa0eaee6565",
+      "source_sha": "87f1e37961cff968630043b8f5bd4fe00581412cbca0ad6aa6937de54e434b19",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/pathlib.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/monkeypatch.py",
+          "src/_pytest/main.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/monkeypatch.py",
+          "src/_pytest/main.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/helpconfig.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/helpconfig.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/main.py",
+          "src/_pytest/hookspec.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-6197",
+      "commit": "e856638ba086fcf5bebf1bebea32d5cf78de87b4",
+      "question_sha": "0bd705587f186c8eef96dccfa2cbe9a2ddc4b69513adb1ce1a3be9d096b05acc",
+      "source_sha": "86653349621934e70c97e94656d769caa378e7748820200813b06697438f836e",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/python.py"
+      ],
+      "body_symbols": {
+        "rank": 11,
+        "all3": false,
+        "top5": [
+          "src/_pytest/main.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 11,
+        "all3": false,
+        "top5": [
+          "src/_pytest/main.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/pytester.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/mark/legacy.py",
+          "src/_pytest/python.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/pytester.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/mark/legacy.py",
+          "src/_pytest/python.py",
+          "src/_pytest/nodes.py"
+        ]
+      },
+      "fusion": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "src/_pytest/pytester.py",
+          "src/_pytest/main.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/cacheprovider.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-6202",
+      "commit": "3a668ea6ff24b0c8f00498c3144c63bac561d925",
+      "question_sha": "c2fd04d70ceadcfb05c40ee6abefdf72db558edc89a71fa33fec5c890771cfd2",
+      "source_sha": "92974c62549ffe14240c80d17ca4d3be923b4de881ca8d81b3db3d17e6257448",
+      "indexed": 56,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/python.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/doctest.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/assertion/rewrite.py",
+          "src/_pytest/doctest.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 26,
+        "all3": false,
+        "top5": [
+          "src/_pytest/compat.py",
+          "src/_pytest/assertion/truncate.py",
+          "src/_pytest/helpconfig.py",
+          "src/_pytest/assertion/__init__.py",
+          "src/_pytest/reports.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 26,
+        "all3": false,
+        "top5": [
+          "src/_pytest/compat.py",
+          "src/_pytest/assertion/truncate.py",
+          "src/_pytest/assertion/__init__.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/helpconfig.py"
+        ]
+      },
+      "fusion": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "src/_pytest/terminal.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/assertion/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7205",
+      "commit": "5e7f1ab4bf58e473e5d7f878eb2b499d7deabd29",
+      "question_sha": "e59383a56f49c18eba3eee2bb552ff857848b06c08df53b5890993824c977734",
+      "source_sha": "08933b15f124afe2a84d0540e06ef403497f6f3fef6c255f1c4598921edcdfc2",
+      "indexed": 61,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/setuponly.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/setuponly.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/python.py",
+          "src/_pytest/capture.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/setuponly.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/python.py",
+          "src/_pytest/capture.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/assertion/util.py",
+          "src/_pytest/setuponly.py",
+          "src/_pytest/pastebin.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/compat.py",
+          "src/_pytest/assertion/util.py",
+          "src/_pytest/setuponly.py",
+          "src/_pytest/pastebin.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/python.py",
+          "src/_pytest/setuponly.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/doctest.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7236",
+      "commit": "c98bc4cd3d687fe9b392d8eecd905627191d4f06",
+      "question_sha": "50804fb9de572666fee05cf652d7ed9bf6e5c84cd2f2d1700582049235579d76",
+      "source_sha": "a6987baf74556456f0f8d778e836d3362b1e242374bbe34214ae903bf5e8d7a2",
+      "indexed": 60,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/unittest.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/debugging.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/runner.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/junitxml.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/debugging.py",
+          "src/_pytest/terminal.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7324",
+      "commit": "19ad5889353c7f5f2b65cc2acd346b7a9e95dfcd",
+      "question_sha": "180f2e9634d354651ac1f9d0e497d940b62e8e540dae0688c944ad200562f08d",
+      "source_sha": "0ccb910686a053eaec9f783993925ddf1d4971f8fc6abbd1099d741983409e15",
+      "indexed": 62,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/mark/expression.py"
+      ],
+      "body_symbols": {
+        "rank": 17,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python_api.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/_code/code.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/assertion/rewrite.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 19,
+        "all3": false,
+        "top5": [
+          "src/_pytest/python_api.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/_code/code.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/assertion/rewrite.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": null,
+        "all3": false,
+        "top5": [
+          "src/_pytest/faulthandler.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/assertion/util.py",
+          "src/_pytest/assertion/truncate.py"
+        ]
+      },
+      "title_plain": {
+        "rank": null,
+        "all3": false,
+        "top5": [
+          "src/_pytest/faulthandler.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/assertion/truncate.py",
+          "src/_pytest/assertion/util.py"
+        ]
+      },
+      "fusion": {
+        "rank": 25,
+        "all3": false,
+        "top5": [
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/faulthandler.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/assertion/rewrite.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7432",
+      "commit": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+      "question_sha": "8d333f28a06d390c0d85856d9a3ed9e2167977a752ec26cbc13549dfe32e2ab9",
+      "source_sha": "19c79da328f579be8edb5c022e8b9eb57df5d8002ce164c507b15198a272c01e",
+      "indexed": 61,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/skipping.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/skipping.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/terminal.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/skipping.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/unittest.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/skipping.py",
+          "src/_pytest/stepwise.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/nodes.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/skipping.py",
+          "src/_pytest/stepwise.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/nodes.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/skipping.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/unittest.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/runner.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7490",
+      "commit": "7f7a36478abe7dd1fa993b115d22606aa0e35e88",
+      "question_sha": "c16421d0605844c26e5f0fe6c1110e568283a763a7e979783c63da2347a3445d",
+      "source_sha": "bc384ca040f60e70ab1ed6ea8f161135dbd9f9a79afcb17f28ccebee84b84a1c",
+      "indexed": 61,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/skipping.py"
+      ],
+      "body_symbols": {
+        "rank": 22,
+        "all3": false,
+        "top5": [
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/outcomes.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/nodes.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 21,
+        "all3": false,
+        "top5": [
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/outcomes.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/hookspec.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "src/_pytest/nodes.py",
+          "src/_pytest/mark/__init__.py",
+          "src/_pytest/_code/code.py",
+          "src/_pytest/outcomes.py",
+          "src/_pytest/tmpdir.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "src/_pytest/nodes.py",
+          "src/_pytest/mark/__init__.py",
+          "src/_pytest/_code/code.py",
+          "src/_pytest/outcomes.py",
+          "src/_pytest/tmpdir.py"
+        ]
+      },
+      "fusion": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "src/_pytest/nodes.py",
+          "src/_pytest/outcomes.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/_code/code.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7521",
+      "commit": "41d211c24a6781843b174379d6d6538f5c17adb9",
+      "question_sha": "e4b500fcbf88e005cd86dcac443b4d50facaeed0ea1a489f6a8b712fafa396bf",
+      "source_sha": "8a96f0354a1e0627344e8856c243af91d620ffdf1afef22bf2d86a7c21278816",
+      "indexed": 61,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/capture.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "src/_pytest/terminal.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/logging.py",
+          "src/_pytest/capture.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "src/_pytest/terminal.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/logging.py",
+          "src/_pytest/capture.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/capture.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/pytester.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pytester.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/terminal.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7571",
+      "commit": "422685d0bdc110547535036c1ff398b5e1c44145",
+      "question_sha": "216879cb16f0f08b10e5685c6e9ed92778d8141240ef171b0c4cf223163ef104",
+      "source_sha": "5527e072f4663f46383b23f53c5c48753cd33f62022d388ce9f90cce823e1750",
+      "indexed": 61,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/logging.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/deprecated.py",
+          "src/_pytest/tmpdir.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/deprecated.py",
+          "src/_pytest/tmpdir.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/reports.py",
+          "src/_pytest/capture.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/capture.py",
+          "src/_pytest/debugging.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/logging.py",
+          "src/_pytest/junitxml.py",
+          "src/_pytest/deprecated.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/capture.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-7982",
+      "commit": "a7e38c5c61928033a2dc1915cbee8caa8544a4d0",
+      "question_sha": "9510fecec6c245905acc694ae519280744d5d2f3d2e9415bdcb5155a956cd51e",
+      "source_sha": "8225c5d0600546a8e8fa156cd00de3a5245be370390046335ed65034835882a5",
+      "indexed": 60,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/pathlib.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/pytester.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/cacheprovider.py",
+          "src/_pytest/main.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "src/_pytest/cacheprovider.py",
+          "src/_pytest/main.py",
+          "src/_pytest/pathlib.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/config/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "src/_pytest/pathlib.py",
+          "src/_pytest/cacheprovider.py",
+          "src/_pytest/config/__init__.py",
+          "src/_pytest/hookspec.py",
+          "src/_pytest/main.py"
+        ]
+      }
+    },
+    {
+      "id": "pytest-dev__pytest-8399",
+      "commit": "6e7dc8bac831cd8cf7a53b08efa366bd84f0c0fe",
+      "question_sha": "c53ae18d1a89876c5d952f802326b95db0cbb5aa7c34b401ee0d0df9db236a8a",
+      "source_sha": "b49b695f032c12530d5704806d52170c654d0de1d9de4ce10f56b8b7ab5b3050",
+      "indexed": 63,
+      "ast_fallback": 0,
+      "targets": [
+        "src/_pytest/python.py",
+        "src/_pytest/unittest.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/mark/structures.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/main.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/mark/structures.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/doctest.py",
+          "src/_pytest/main.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/deprecated.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/deprecated.py",
+          "src/_pytest/runner.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/cacheprovider.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "src/_pytest/unittest.py",
+          "src/_pytest/fixtures.py",
+          "src/_pytest/python_api.py",
+          "src/_pytest/cacheprovider.py",
+          "src/_pytest/runner.py"
+        ]
+      }
+    }
+  ]
+}

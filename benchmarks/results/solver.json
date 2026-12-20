@@ -1,0 +1,1002 @@
+{
+  "version": "5.5.0.0",
+  "domain": [
+    0,
+    100000000
+  ],
+  "seed": 614,
+  "candidate_pairs": 55,
+  "supplementary": 256,
+  "disagreements": [],
+  "case_witnesses": [
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        9999,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 9999,
+        "actual": 8999,
+        "expected": 9999
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        10001,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 10000,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -1001
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 8999,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -999
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 9001,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">",
+        9999,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        9998,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 9998,
+        "actual": 8998,
+        "expected": 9998
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        10002,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 10000,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "coupon"
+    },
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        9999,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 9999,
+        "actual": 8999,
+        "expected": 9999
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        10001,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 10000,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -1001
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 8999,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        10000,
+        -999
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 9001,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">",
+        9999,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        9998,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 9998,
+        "actual": 8998,
+        "expected": 9998
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        ">=",
+        10002,
+        -1000
+      ],
+      "rhs": [
+        ">=",
+        10000,
+        -1000
+      ],
+      "counterexample": {
+        "amount": 10000,
+        "actual": 10000,
+        "expected": 9000
+      },
+      "ok": true,
+      "case": "sparse"
+    },
+    {
+      "lhs": [
+        "<",
+        4900,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4899,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 4899,
+        "actual": 4899,
+        "expected": 5499
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4901,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 4900,
+        "actual": 5500,
+        "expected": 4900
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4900,
+        599
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 0,
+        "actual": 599,
+        "expected": 600
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4900,
+        601
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 0,
+        "actual": 601,
+        "expected": 600
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<=",
+        4899,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4898,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 4898,
+        "actual": 4898,
+        "expected": 5498
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        4902,
+        600
+      ],
+      "rhs": [
+        "<",
+        4900,
+        600
+      ],
+      "counterexample": {
+        "amount": 4900,
+        "actual": 5500,
+        "expected": 4900
+      },
+      "ok": true,
+      "case": "shipping"
+    },
+    {
+      "lhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9899,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 9899,
+        "actual": 9899,
+        "expected": 11099
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9901,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 9900,
+        "actual": 11100,
+        "expected": 9900
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9900,
+        1199
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 0,
+        "actual": 1199,
+        "expected": 1200
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9900,
+        1201
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 0,
+        "actual": 1201,
+        "expected": 1200
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<=",
+        9899,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9898,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 9898,
+        "actual": 9898,
+        "expected": 11098
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        "<",
+        9902,
+        1200
+      ],
+      "rhs": [
+        "<",
+        9900,
+        1200
+      ],
+      "counterexample": {
+        "amount": 9900,
+        "actual": 11100,
+        "expected": 9900
+      },
+      "ok": true,
+      "case": "shipping-delta"
+    },
+    {
+      "lhs": [
+        ">=",
+        500,
+        80
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">=",
+        499,
+        80
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": {
+        "amount": 499,
+        "actual": 579,
+        "expected": 499
+      },
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">=",
+        500,
+        79
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": {
+        "amount": 500,
+        "actual": 579,
+        "expected": 580
+      },
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">=",
+        500,
+        81
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": {
+        "amount": 500,
+        "actual": 581,
+        "expected": 580
+      },
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">",
+        499,
+        80
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">=",
+        498,
+        80
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": {
+        "amount": 498,
+        "actual": 578,
+        "expected": 498
+      },
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">=",
+        502,
+        80
+      ],
+      "rhs": [
+        ">=",
+        500,
+        80
+      ],
+      "counterexample": {
+        "amount": 500,
+        "actual": 500,
+        "expected": 580
+      },
+      "ok": true,
+      "case": "points"
+    },
+    {
+      "lhs": [
+        ">",
+        800,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        799,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 800,
+        "actual": 920,
+        "expected": 800
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        801,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 801,
+        "actual": 801,
+        "expected": 921
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        800,
+        119
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 801,
+        "actual": 920,
+        "expected": 921
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        800,
+        121
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 801,
+        "actual": 922,
+        "expected": 921
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">=",
+        801,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        798,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 799,
+        "actual": 919,
+        "expected": 799
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">",
+        802,
+        120
+      ],
+      "rhs": [
+        ">",
+        800,
+        120
+      ],
+      "counterexample": {
+        "amount": 801,
+        "actual": 801,
+        "expected": 921
+      },
+      "ok": true,
+      "case": "strict"
+    },
+    {
+      "lhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        19999,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 19999,
+        "actual": 16999,
+        "expected": 19999
+      },
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        20001,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 20000,
+        "actual": 20000,
+        "expected": 17000
+      },
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        20000,
+        -3001
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 20000,
+        "actual": 16999,
+        "expected": 17000
+      },
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        20000,
+        -2999
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 20000,
+        "actual": 17001,
+        "expected": 17000
+      },
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">",
+        19999,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": null,
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        19998,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 19998,
+        "actual": 16998,
+        "expected": 19998
+      },
+      "ok": true,
+      "case": "member"
+    },
+    {
+      "lhs": [
+        ">=",
+        20002,
+        -3000
+      ],
+      "rhs": [
+        ">=",
+        20000,
+        -3000
+      ],
+      "counterexample": {
+        "amount": 20000,
+        "actual": 20000,
+        "expected": 17000
+      },
+      "ok": true,
+      "case": "member"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+name: codepilot-checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --python 3.12
+      - run: uv run --frozen ruff check codepilot benchmarks scripts quality
+      - run: uv run --frozen mypy codepilot benchmarks scripts --ignore-missing-imports
+      - run: uv run --frozen python -B -m pytest -q --junitxml=results.xml
+      - run: uv run --frozen python -B -m benchmarks.audit
+      - run: uv run --frozen python -B -m codepilot ci examples/gate/review.toml --junit gate.xml
+      - run: uv run --frozen python -B -m codepilot demo
+      - run: uv run --frozen python -B cancel_demo.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-test-evidence
+          path: |
+            results.xml
+            gate.xml
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build

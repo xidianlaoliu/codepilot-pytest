@@ -1,0 +1,2964 @@
+{
+  "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "parquet_sha": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "repo": "sphinx-doc/sphinx",
+  "summary": {
+    "body_plain": {
+      "n": 44,
+      "hit1": 13,
+      "hit3": 19,
+      "hit5": 26,
+      "all3": 17,
+      "mrr": 0.4118
+    },
+    "body_symbols": {
+      "n": 44,
+      "hit1": 13,
+      "hit3": 18,
+      "hit5": 25,
+      "all3": 16,
+      "mrr": 0.4059
+    },
+    "title_plain": {
+      "n": 44,
+      "hit1": 22,
+      "hit3": 30,
+      "hit5": 31,
+      "all3": 24,
+      "mrr": 0.61
+    },
+    "title_symbols": {
+      "n": 44,
+      "hit1": 22,
+      "hit3": 30,
+      "hit5": 32,
+      "all3": 24,
+      "mrr": 0.6123
+    },
+    "fusion": {
+      "n": 44,
+      "hit1": 16,
+      "hit3": 24,
+      "hit5": 32,
+      "all3": 19,
+      "mrr": 0.5098
+    }
+  },
+  "rows": [
+    {
+      "id": "sphinx-doc__sphinx-10323",
+      "commit": "31eba1a76dd485dc633cae48227b46879eda5df4",
+      "question_sha": "0fcf6de2a6f0a17e5c865aa74e2778d0c8446affeda2049208139a2a9e51ecfb",
+      "source_sha": "4936ea69edea0d75390ba8e083192b428e78a5fc67e0b8895ccef828e00f2aa1",
+      "indexed": 176,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/directives/code.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/directives/code.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/directives/code.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/directives/code.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/domains/std.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/pycode/parser.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/directives/code.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/domains/std.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/pycode/parser.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/directives/code.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10435",
+      "commit": "f1061c012e214f16fd8790dec3c283d787e3daa8",
+      "question_sha": "b4872924d0011be6f58565cf273e01f1694c225a40ebe7088658537190f4d634",
+      "source_sha": "fd47f156127a5ffab958351f098b0544cbf8848a17d83ebbe03e4fb7119cd195",
+      "indexed": 175,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/writers/latex.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/application.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/addnodes.py",
+          "sphinx/writers/texinfo.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/application.py",
+          "sphinx/addnodes.py",
+          "sphinx/writers/texinfo.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/util/texescape.py",
+          "sphinx/ext/graphviz.py",
+          "sphinx/ext/inheritance_diagram.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/util/texescape.py",
+          "sphinx/ext/graphviz.py",
+          "sphinx/ext/inheritance_diagram.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/application.py",
+          "sphinx/util/texescape.py",
+          "sphinx/addnodes.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10449",
+      "commit": "36367765fe780f962bba861bf368a765380bbc68",
+      "question_sha": "e4dc8cbc1a7126c2e5f8e6fbcbee1f8c9c7af148ee21c3197aa1d39af9789228",
+      "source_sha": "c50f953719218715007aea27121b308e2c900b57460b17eb50275b1fd6892cc5",
+      "indexed": 175,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/typehints.py"
+      ],
+      "body_symbols": {
+        "rank": 63,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/application.py",
+          "sphinx/config.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 66,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/application.py",
+          "sphinx/config.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 12,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10466",
+      "commit": "cab2d93076d0cca7c53fac885f927dde3e2a5fec",
+      "question_sha": "0a4eda70fab42156575680670726c64d474d49855799ea85c69403c00bac467e",
+      "source_sha": "70c4cd7f7fdee7c32c3afe4cdc26df20ecb498a6528da1fbc0c28038ffe3ca81",
+      "indexed": 175,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/builders/gettext.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/gettext.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/gettext.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/gettext.py",
+          "sphinx/domains/math.py",
+          "sphinx/util/docfields.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/std.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/gettext.py",
+          "sphinx/domains/math.py",
+          "sphinx/util/docfields.py",
+          "sphinx/domains/std.py",
+          "sphinx/ext/autosectionlabel.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/gettext.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/domains/c.py",
+          "sphinx/builders/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10614",
+      "commit": "ac2b7599d212af7d04649959ce6926c63c3133fa",
+      "question_sha": "85302a4ff4ab4354a78e84ee8f52395275bea0742f344108c83e44750c7df769",
+      "source_sha": "4e2ad1222810fdf00e20e2190afdfb3428a7b19d9e5b16238e49eed1fed42647",
+      "indexed": 170,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/inheritance_diagram.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/graphviz.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/imgmath.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/graphviz.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/imgmath.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/graphviz.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10673",
+      "commit": "f35d2a6cc726f97d0e859ca7a0e1729f7da8a6c8",
+      "question_sha": "60f6e0fc278c9244ed37db5bd0b123e0a1b9172abf24f54331917cf8397cc0db",
+      "source_sha": "1ba57e68f884b04dc7669f4316cc8ef3a16fbc3201ca0a61b7e2b8d365991709",
+      "indexed": 174,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/directives/other.py",
+        "sphinx/environment/adapters/toctree.py",
+        "sphinx/environment/collectors/toctree.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/application.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/domains/std.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/application.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/domains/std.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/domains/std.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/directives/other.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/domains/std.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/directives/other.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/domains/std.py",
+          "sphinx/environment/adapters/toctree.py",
+          "sphinx/directives/other.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-11445",
+      "commit": "71db08c05197545944949d5aa76cd340e7143627",
+      "question_sha": "57a0ed0ab1184a0426dcb736e07e5ab3dc33bb5d44c4650faa0f5980ac3124b9",
+      "source_sha": "043cb3c545db28dc3b33ecc5750ef2d65d9603bb3346e6d346b6b3e125431583",
+      "indexed": 170,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/util/rst.py"
+      ],
+      "body_symbols": {
+        "rank": 14,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/config.py",
+          "sphinx/cmd/build.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 14,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/config.py",
+          "sphinx/cmd/build.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/util/rst.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/parsers.py",
+          "sphinx/writers/texinfo.py",
+          "sphinx/config.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/util/rst.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/parsers.py",
+          "sphinx/writers/texinfo.py",
+          "sphinx/config.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/config.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/writers/texinfo.py",
+          "sphinx/util/rst.py",
+          "sphinx/transforms/i18n.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-11510",
+      "commit": "6cb783c0024a873722952a67ebb9f41771c8eb6d",
+      "question_sha": "24a37669463019053b14ce6b50ebd8cea7ee30511fec06826007317b735f14f7",
+      "source_sha": "c34194827bd3c32593df04582d2f1448e2dd4816c1c6110770732a05a161c8a9",
+      "indexed": 171,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/directives/other.py"
+      ],
+      "body_symbols": {
+        "rank": 38,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/writers/html5.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 38,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/writers/html5.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 28,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/todo.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 27,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/todo.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "fusion": {
+        "rank": 34,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/environment/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7440",
+      "commit": "9bb204dcabe6ba0fc422bf4a45ad0c79c680d90b",
+      "question_sha": "0645eba0513540fc2eeece5f6ea567b26603c6eb0e3f729bd3a0f88ccaa1b387",
+      "source_sha": "b9baf0e6252fd47e6ea31802a613218d074ee850f92abeca618e24ff9eb40a13",
+      "indexed": 181,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/std.py"
+      ],
+      "body_symbols": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py",
+          "sphinx/cmd/build.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py",
+          "sphinx/cmd/build.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/std.py",
+          "sphinx/writers/html5.py",
+          "sphinx/writers/html.py",
+          "sphinx/writers/text.py",
+          "sphinx/transforms/i18n.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/std.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/writers/manpage.py",
+          "sphinx/addnodes.py",
+          "sphinx/writers/html5.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/std.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/writers/latex.py",
+          "sphinx/domains/c.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7454",
+      "commit": "aca3f825f2e4a8817190f3c885a242a285aa0dba",
+      "question_sha": "8c57fd428114b57c9ca59fd8f6d4c51642c0d6daf18ef4ed55a4970771e42f71",
+      "source_sha": "9a48dda00045a8bc93a9095853a56feace109dec93566281763291c9dbc97e63",
+      "indexed": 181,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/html5.py",
+          "sphinx/writers/html.py",
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/intersphinx.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/html5.py",
+          "sphinx/writers/html.py",
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/intersphinx.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 30,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/autodoc/directive.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 30,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/autodoc/directive.py"
+        ]
+      },
+      "fusion": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/typehints.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7462",
+      "commit": "b3e26a6c851133b82b50f4b68b53692076574d13",
+      "question_sha": "65965ce90faf8fc0f32b45cc01aadf1485489ecc5f385e6f69e3ba94adc77de2",
+      "source_sha": "93ad637ed4ad121186b717f81661ae68ee8709a5b289089157fcf0ad963497fa",
+      "indexed": 181,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py",
+        "sphinx/pycode/ast.py"
+      ],
+      "body_symbols": {
+        "rank": 11,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/util/inspect.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 12,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/writers/texinfo.py",
+          "sphinx/domains/python.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/texinfo.py",
+          "sphinx/util/inspect.py",
+          "sphinx/domains/python.py",
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/writers/texinfo.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7590",
+      "commit": "2e506c5ab457cba743bb47eb5b8c8eb9dd51d23d",
+      "question_sha": "d5c82ea1a5a72d4684b56dc2b62526f0fc42a34fe079710277fd364ac446fe2e",
+      "source_sha": "6bc32431037a00973df6cffc1269aca849cb5fd9a07ee14442b2552ef3982b34",
+      "indexed": 181,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/c.py",
+        "sphinx/domains/cpp.py",
+        "sphinx/util/cfamily.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py",
+          "sphinx/util/cfamily.py",
+          "sphinx/application.py",
+          "sphinx/locale/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/cpp.py",
+          "sphinx/util/cfamily.py",
+          "sphinx/domains/c.py",
+          "sphinx/application.py",
+          "sphinx/locale/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/util/cfamily.py",
+          "sphinx/testing/util.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/builders/latex/theming.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/util/cfamily.py",
+          "sphinx/testing/util.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/builders/latex/theming.py",
+          "sphinx/locale/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/util/cfamily.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7748",
+      "commit": "9988d5ce267bf0df4791770b469431b1fb00dcdd",
+      "question_sha": "f28d1da1fb94f709b1765fc918a4e8092318a16176c6d24177c6b3b0b97c848d",
+      "source_sha": "47524f2ac76bc40337123ebd0ca8b4f7808b4f39a9389c16d132b6a3352cde65",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/pycode/parser.py",
+          "sphinx/directives/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/pycode/parser.py",
+          "sphinx/directives/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/type_comment.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/util/inspect.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/pycode/parser.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7757",
+      "commit": "212fd67b9f0b4fae6a7c3501fdf1a9a5b2801329",
+      "question_sha": "03e1db678dda743721d7915ec45986052c2380470d3f644760c6ac313bd94641",
+      "source_sha": "47524f2ac76bc40337123ebd0ca8b4f7808b4f39a9389c16d132b6a3352cde65",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/util/inspect.py"
+      ],
+      "body_symbols": {
+        "rank": 11,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/application.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 11,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/application.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/autodoc/type_comment.py",
+          "sphinx/testing/fixtures.py",
+          "sphinx/cmd/build.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/autodoc/type_comment.py",
+          "sphinx/testing/fixtures.py",
+          "sphinx/cmd/build.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/util/inspect.py",
+          "sphinx/application.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7889",
+      "commit": "ec9af606c6cfa515f946d74da9b51574f2f9b16f",
+      "question_sha": "e5c05ec7da95bd516263dbc8bbf6d7546c600c6caf599a9cbca8e101775ed227",
+      "source_sha": "fbdec72776de707e329b0067a17a988f20b0408be4a74a8c96c192ff1957b3c6",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/mock.py"
+      ],
+      "body_symbols": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/intersphinx.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 16,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/intersphinx.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/pycode/ast.py",
+          "sphinx/application.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/pycode/ast.py",
+          "sphinx/application.py"
+        ]
+      },
+      "fusion": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7910",
+      "commit": "27ac10de04697e2372d31db5548e56a7c6d9265d",
+      "question_sha": "f450127dfa50373977cec6ccb5c88131f0c105f763d92e543f9903986f4ebf2e",
+      "source_sha": "120e01e8899af84809af4eac0bf63affff32c726b2ecb86907abc9cefd6a4af9",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/napoleon/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/util/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/util/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/builders/text.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 17,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/environment/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7985",
+      "commit": "f30284ef926ebaf04b176f21b421e2dffc679792",
+      "question_sha": "b4be81223384b69eafabc541af4a6b225e9c3efe6b9a9b92b8791411a017f097",
+      "source_sha": "152836f7e3101dc60a8ed1962f9b805e3365fa1973356db2727561c31083fa0a",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/builders/linkcheck.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/builders/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/linkcheck.py",
+          "sphinx/environment/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/builders/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/linkcheck.py",
+          "sphinx/environment/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/roles.py",
+          "sphinx/domains/c.py",
+          "sphinx/cmd/make_mode.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/roles.py",
+          "sphinx/domains/c.py",
+          "sphinx/cmd/make_mode.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/cmd/make_mode.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8035",
+      "commit": "5e6da19f0e44a0ae83944fb6ce18f18f781e1a6e",
+      "question_sha": "96ae8b778126ceda9e3cf3c7b03e9687f30a2a9a85ae162799fc4910aa2ed2f7",
+      "source_sha": "5a64fc0c49da655a5313616ccfc5d88537c5763270d7e5af3325c91318f6768c",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/intersphinx.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/intersphinx.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/directive.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/importer.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/directive.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/importer.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/directive.py",
+          "sphinx/application.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8056",
+      "commit": "e188d56ed1248dead58f3f8018c0e9a3f99193f7",
+      "question_sha": "82912beb5f2145deb8a5966255c588270ccb59dc996865d0be2ec011eb2199e8",
+      "source_sha": "b208a5d1393a0343fbb76e52f71c7cc2b0ac9e11e8c8c4789f2b342358239b7e",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/napoleon/docstring.py"
+      ],
+      "body_symbols": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/type_comment.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/domains/c.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8120",
+      "commit": "795747bdb6b8fb7d717d5bbfc2c3316869e66a73",
+      "question_sha": "8e9234872a6a2eacea22f1496c359f44fb9478302008fe6a83c226e36c12e845",
+      "source_sha": "a1d4e21a151135a85b59a6b4f9ec19f87507faca7a9dc7d4eeeb7deedcab1dae",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/application.py",
+        "sphinx/locale/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/locale/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/config.py",
+          "sphinx/util/i18n.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/locale/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/config.py",
+          "sphinx/util/i18n.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/locale/__init__.py",
+          "sphinx/util/i18n.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/gettext.py",
+          "sphinx/addnodes.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/locale/__init__.py",
+          "sphinx/util/i18n.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/gettext.py",
+          "sphinx/addnodes.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/locale/__init__.py",
+          "sphinx/util/i18n.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/gettext.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8265",
+      "commit": "b428cd2404675475a5c3dc2a2b0790ba57676202",
+      "question_sha": "88e39e4d0b442ec231cd6832a2d2e36c12e1ce8a5536bb7cd2b179fc0d0f5d4c",
+      "source_sha": "b2462eb3669996e6465d3e54ea6e2acd6ff4951a8d1ad36cc59919d1e4c38479",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/pycode/ast.py"
+      ],
+      "body_symbols": {
+        "rank": 148,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 148,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/inspect.py",
+          "sphinx/pycode/parser.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/typing.py"
+        ]
+      },
+      "fusion": {
+        "rank": 52,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8269",
+      "commit": "1e2ccd8f0eca0870cf6f8fce6934e2da8eba9b72",
+      "question_sha": "923c6e7b55025b672bb659e26139ef60fa17a1db43b47b258ffe178c459da0ee",
+      "source_sha": "fc4c87fd5810b1fed190911a84965d727c4ca28c1ad62a6ba8ab671006bfb2ba",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/builders/linkcheck.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/cmd/build.py",
+          "sphinx/config.py",
+          "sphinx/application.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/cmd/build.py",
+          "sphinx/config.py",
+          "sphinx/application.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/cmd/build.py",
+          "sphinx/roles.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/cmd/build.py",
+          "sphinx/roles.py",
+          "sphinx/util/docutils.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/cmd/build.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/writers/texinfo.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8459",
+      "commit": "68aa4fb29e7dfe521749e1e14f750d7afabb3481",
+      "question_sha": "9dcdc4566142661855f41e31ae4cf9d46b47615ad39bd6301c73fc4b10961b32",
+      "source_sha": "de7e49c843a188e04d72cb5e77f1946b2323966cf1dad2ff3ed9604ec81e1553",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/typehints.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/application.py",
+          "sphinx/util/inspect.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/inspect.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/inspect.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/inspect.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8475",
+      "commit": "3ea1ec84cc610f7a9f4f6b354e264565254923ff",
+      "question_sha": "c87d12be26912bd89aac3faf40b198f1b74320a12655b2abef2171470ac2e4a2",
+      "source_sha": "af633f395be0347eb89edbe2e32521dff5d807c7fe151816f7333c691165fc3a",
+      "indexed": 182,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/builders/linkcheck.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/util/smartypants.py",
+          "sphinx/util/requests.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/util/smartypants.py",
+          "sphinx/util/requests.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/transforms/post_transforms/__init__.py",
+          "sphinx/domains/python.py",
+          "sphinx/search/__init__.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/transforms/post_transforms/__init__.py",
+          "sphinx/domains/python.py",
+          "sphinx/search/__init__.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/linkcheck.py",
+          "sphinx/domains/python.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8548",
+      "commit": "dd1615c59dc6fff633e27dbb3861f2d27e1fb976",
+      "question_sha": "a1ecf29b27b2e3f5234fc2b5e78a9dd7f6c8d30f76ea8865f937b11bedff817c",
+      "source_sha": "3c932e53be074b6b96d3b9ea56e835c730cc5587d4bfe9dcc02e88b71814c157",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/importer.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/directive.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/directive.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8551",
+      "commit": "57ed10c68057c96491acbd3e62254ccfaf9e3861",
+      "question_sha": "58d962daf278c4467895528024acf3b8dfa071c20017fa8833368afde5d16127",
+      "source_sha": "816b22674af6668f57a0e560b31037e2995e7ad91e3f1739583f8c450ce9e28b",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py",
+        "sphinx/util/docfields.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/python.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/std.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/python.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/std.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/util/docutils.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/util/rst.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 13,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/domains/c.py",
+          "sphinx/util/docutils.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/util/rst.py"
+        ]
+      },
+      "fusion": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/domains/python.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8593",
+      "commit": "07983a5a8704ad91ae855218ecbda1c8598200ca",
+      "question_sha": "d7effae724de781c85e5161edc1f678b7be1bc9f182573c653cd9ddabb9b77c8",
+      "source_sha": "e66ab617a00bc00d6a80c4104ac3c8c7f41d3e74b67bad5a08706c1f3f1d9376",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/ext/autodoc/importer.py"
+      ],
+      "body_symbols": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/mock.py",
+          "sphinx/application.py",
+          "sphinx/util/nodes.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/mock.py",
+          "sphinx/application.py",
+          "sphinx/util/nodes.py"
+        ]
+      },
+      "fusion": {
+        "rank": 3,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8595",
+      "commit": "b19bce971e82f2497d67fdacdeca8db08ae0ba56",
+      "question_sha": "ce14051ca3123a21de83ce698f03f2335366c93e30b7fe8a6a561d7ad3bf9c92",
+      "source_sha": "df511a7aaf2a6591f91ccf780cf13ee8906d246fe7ab59f4dca3eff8ee27945d",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/autodoc/type_comment.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autodoc/importer.py",
+          "sphinx/ext/autodoc/typehints.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8621",
+      "commit": "21698c14461d27933864d73e6fba568a154e83b3",
+      "question_sha": "2e7416ab10372674d54741c06abd51e2e63bcc96d2cb99a4e9dcf2bab14e7398",
+      "source_sha": "f94b8d7f60d84885d3c616d55a417a72707dae6fa49fb00e91a0afb30cef1efc",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/builders/html/transforms.py"
+      ],
+      "body_symbols": {
+        "rank": 16,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/writers/latex.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 17,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/writers/html.py",
+          "sphinx/domains/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/html/transforms.py",
+          "sphinx/writers/latex.py",
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/writers/texinfo.py",
+          "sphinx/util/jsdump.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/builders/html/transforms.py",
+          "sphinx/ext/inheritance_diagram.py",
+          "sphinx/util/jsdump.py",
+          "sphinx/writers/html5.py",
+          "sphinx/writers/html.py"
+        ]
+      },
+      "fusion": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/writers/html.py",
+          "sphinx/writers/html5.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/transforms.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8638",
+      "commit": "4b452338f914d4f6b54704222d70ae8a746e3db5",
+      "question_sha": "b5a9c6538deb18fe56866cd9cf31dcea4b905e00627c7080e78d360f4b8ff077",
+      "source_sha": "466b9fb8873fc6fca7a712e75ef11b4b9c0d593d2cb49198be83cce30a7c8778",
+      "indexed": 176,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 16,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/cmd/build.py",
+          "sphinx/domains/cpp.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 17,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/cmd/build.py",
+          "sphinx/domains/cpp.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/setup_command.py",
+          "sphinx/parsers.py",
+          "sphinx/environment/adapters/indexentries.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 26,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/setup_command.py",
+          "sphinx/parsers.py",
+          "sphinx/environment/adapters/indexentries.py"
+        ]
+      },
+      "fusion": {
+        "rank": 14,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/config.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8721",
+      "commit": "82ef497a8c88f0f6e50d84520e7276bfbf65025d",
+      "question_sha": "8ddd4122c0b51c78f89d87f0bb5385f35f3bdad910e0b070095284e06d319cfc",
+      "source_sha": "6043ee869a5152d5d799f0ccbf482052f9c546cafc4d13b8a06c1caea35ed24b",
+      "indexed": 183,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/viewcode.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/viewcode.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/viewcode.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/viewcode.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/builders/epub3.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/viewcode.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/builders/epub3.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/viewcode.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/application.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9229",
+      "commit": "876fa81e0a038cda466925b85ccf6c5452e0f685",
+      "question_sha": "0f5f3b667514c65b97309bc8b690f4e4529a6a40f042f481f4f91059e068c284",
+      "source_sha": "08d56cd4502068f40f6341b61c52e6162d2e3e3de0a5a81dd4c5154ec7449c4c",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/__init__.py"
+      ],
+      "body_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/config.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/config.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/util/nodes.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 10,
+        "all3": false,
+        "top5": [
+          "sphinx/transforms/i18n.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/directives/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/locale/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9230",
+      "commit": "567ff22716ac258b9edd2c1711d766b440ac0b11",
+      "question_sha": "475b73c0956b542bec50f0f8d1db1caef5b2eb37bbd664429e998d1de7d2803a",
+      "source_sha": "c3ac857ec055f3a8800bc900b70016a60861149690e30dd59a01bee52ed22861",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/util/docfields.py"
+      ],
+      "body_symbols": {
+        "rank": 78,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 77,
+        "all3": false,
+        "top5": [
+          "sphinx/builders/_epub_base.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/util/typing.py",
+          "sphinx/jinja2glue.py",
+          "sphinx/search/fr.py",
+          "sphinx/util/requests.py",
+          "sphinx/util/nodes.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "sphinx/util/typing.py",
+          "sphinx/jinja2glue.py",
+          "sphinx/search/fr.py",
+          "sphinx/util/requests.py",
+          "sphinx/util/nodes.py"
+        ]
+      },
+      "fusion": {
+        "rank": 33,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/util/nodes.py",
+          "sphinx/util/inspect.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9258",
+      "commit": "06107f838c28ab6ca6bfc2cc208e15997fcb2146",
+      "question_sha": "caa18a812c987b34615625fd0f406c08bd3504d4015e7455641948d08a2874d3",
+      "source_sha": "98c8a9ca44ef4da4e03c49103072a1db5eaeb18491fdf3c18728e88a75433fb2",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/domains/python.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/domains/python.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 22,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/imgmath.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/builders/epub3.py",
+          "sphinx/addnodes.py",
+          "sphinx/testing/fixtures.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 23,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/imgmath.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/builders/epub3.py",
+          "sphinx/addnodes.py",
+          "sphinx/testing/fixtures.py"
+        ]
+      },
+      "fusion": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/addnodes.py",
+          "sphinx/builders/epub3.py",
+          "sphinx/ext/imgmath.py",
+          "sphinx/config.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9281",
+      "commit": "8ec06e9a1bd862cd713b9db748e039ccc7b3e15b",
+      "question_sha": "61cd4f796f4dfab0642eabf351f520b7aa8466e3c48981a7ed7e9ee46945ea35",
+      "source_sha": "bb802ab0f6d4e0a05d426f00cc02cc1e33de5864f4791eb259a1c7157ecd1215",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/util/inspect.py"
+      ],
+      "body_symbols": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/domains/c.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/application.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/application.py",
+          "sphinx/domains/cpp.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/config.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/domains/__init__.py",
+          "sphinx/domains/c.py",
+          "sphinx/config.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/domains/c.py",
+          "sphinx/config.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9320",
+      "commit": "e05cef574b8f23ab1b57f57e7da6dee509a4e230",
+      "question_sha": "08edfd68979ddbc79c6033e8a0e0dd2d28234f686eff6509e03d66f898a75f50",
+      "source_sha": "1917b714ed9e6f01823063a1434073835d00fd3fcfacb53f2ad1da5e8f575559",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/cmd/quickstart.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/util/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/config.py",
+          "sphinx/util/__init__.py",
+          "sphinx/cmd/build.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/config.py",
+          "sphinx/cmd/build.py",
+          "sphinx/util/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/apidoc.py",
+          "sphinx/config.py",
+          "sphinx/util/__init__.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9367",
+      "commit": "6918e69600810a4664e53653d6ff0290c3c4a788",
+      "question_sha": "e7401e90c115ae07a961fc5fff7fbdf34ad86046cad2918dee5c1ced0835c77c",
+      "source_sha": "70c04b0a9abb17745aaa22439565032e29b90827968f88061e5d85d1c1cd5fb2",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/pycode/ast.py"
+      ],
+      "body_symbols": {
+        "rank": 7,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py",
+          "sphinx/util/inspect.py",
+          "sphinx/application.py",
+          "sphinx/util/texescape.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 9,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py",
+          "sphinx/util/inspect.py",
+          "sphinx/application.py",
+          "sphinx/util/texescape.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 55,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/writers/latex.py",
+          "sphinx/application.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 57,
+        "all3": false,
+        "top5": [
+          "sphinx/domains/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/writers/latex.py",
+          "sphinx/application.py"
+        ]
+      },
+      "fusion": {
+        "rank": 18,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/writers/latex.py",
+          "sphinx/domains/cpp.py",
+          "sphinx/domains/c.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9461",
+      "commit": "939c7bb7ff7c53a4d27df067cea637540f0e1dad",
+      "question_sha": "e810ad59fa9bd4a9eeeea2a700b6e2f44989c1170af9dff2f06e33c0366f23be",
+      "source_sha": "3c29947549e3a51f5e4ceafbaf1aa841934bdd2bcfd3deb9fa3301d2f4968dcf",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py",
+        "sphinx/ext/autodoc/__init__.py",
+        "sphinx/util/inspect.py"
+      ],
+      "body_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/domains/python.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/pycode/__init__.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/pycode/__init__.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "fusion": {
+        "rank": 1,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/domains/python.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9591",
+      "commit": "9ed054279aeffd5b1d0642e2d24a8800389de29f",
+      "question_sha": "0e2821be0612b5da26b4e92b718386fd88eff7cabcd05b933565c71d1eb12310",
+      "source_sha": "3c07981827e77bf52e671cfa32bd8afca7da9feb38211071c90aeaf96a7f36a0",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 27,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/domains/c.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 27,
+        "all3": false,
+        "top5": [
+          "sphinx/writers/latex.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/domains/c.py",
+          "sphinx/builders/_epub_base.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/addnodes.py",
+          "sphinx/domains/python.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/addnodes.py",
+          "sphinx/domains/python.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/builders/latex/__init__.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "fusion": {
+        "rank": 8,
+        "all3": false,
+        "top5": [
+          "sphinx/environment/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/addnodes.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/builders/latex/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9602",
+      "commit": "6c38f68dae221e8cfc70c137974b8b88bd3baaab",
+      "question_sha": "8b3d0b989b34d3858d1fdab40be224d97156f4492eacdab7e03a8464a3b3fc39",
+      "source_sha": "8f37203a5f6613a38644e30a910bab1bfa3056ed3dd53064e56f338def958a19",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 23,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/domains/c.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/config.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 25,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/config.py",
+          "sphinx/domains/c.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 19,
+        "all3": false,
+        "top5": [
+          "sphinx/transforms/post_transforms/__init__.py",
+          "sphinx/config.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/writers/latex.py",
+          "sphinx/writers/texinfo.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 16,
+        "all3": false,
+        "top5": [
+          "sphinx/transforms/post_transforms/__init__.py",
+          "sphinx/config.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/transforms/post_transforms/code.py",
+          "sphinx/ext/napoleon/docstring.py"
+        ]
+      },
+      "fusion": {
+        "rank": 17,
+        "all3": false,
+        "top5": [
+          "sphinx/config.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/doctest.py",
+          "sphinx/writers/latex.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9658",
+      "commit": "232dbe41c5250eb7d559d40438c4743483e95f15",
+      "question_sha": "864ee40436eb06a81c78a6859e729afe8a588e7eb14084bdf21bdc2bcddb6638",
+      "source_sha": "676e6f36ea1c7f34919e9d4e7261a43ac94b680d59d437381c8d12cb1f08f1d1",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/mock.py"
+      ],
+      "body_symbols": {
+        "rank": 55,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/application.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 54,
+        "all3": false,
+        "top5": [
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/application.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/apidoc.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/mock.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autodoc/mock.py",
+          "sphinx/util/inspect.py",
+          "sphinx/ext/napoleon/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 15,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autosummary/generate.py",
+          "sphinx/ext/autosummary/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9673",
+      "commit": "5fb51fb1467dc5eea7505402c3c5d9b378d3b441",
+      "question_sha": "2ba47ebb1d0539a1e823e2599cac539707a8854442598a39d1bdfc0f53f3beab",
+      "source_sha": "d9754e12f98be55323832201abf1c185c4d883c7784b28a42faaa8530183c503",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/ext/autodoc/typehints.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/typehints.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/ext/autodoc/typehints.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      },
+      "fusion": {
+        "rank": 3,
+        "all3": true,
+        "top5": [
+          "sphinx/ext/napoleon/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/ext/autodoc/typehints.py",
+          "sphinx/ext/napoleon/docstring.py",
+          "sphinx/ext/autosummary/__init__.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9698",
+      "commit": "f050a7775dfc9000f55d023d36d925a8d02ccfa8",
+      "question_sha": "82817bf908567d4b2440527a5a9d7f9366fbbe66febcd0e6cbf4491242ddb342",
+      "source_sha": "9c5435a6cb486bda4cc08af6f1468ecf58fe22eea0db8bb5d3f639e5226c9c77",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/domains/python.py"
+      ],
+      "body_symbols": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/domains/python.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 5,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/builders/_epub_base.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/domains/python.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/python.py",
+          "sphinx/domains/javascript.py",
+          "sphinx/util/docutils.py",
+          "sphinx/registry.py",
+          "sphinx/application.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/domains/python.py",
+          "sphinx/domains/javascript.py",
+          "sphinx/registry.py",
+          "sphinx/application.py",
+          "sphinx/util/docutils.py"
+        ]
+      },
+      "fusion": {
+        "rank": 2,
+        "all3": true,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/domains/python.py",
+          "sphinx/environment/__init__.py",
+          "sphinx/ext/autodoc/__init__.py",
+          "sphinx/registry.py"
+        ]
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-9711",
+      "commit": "81a4fd973d4cfcb25d01a7b0be62cdb28f82406d",
+      "question_sha": "78dddaf2c40b9555bd393106c343e157f6405d34142ebeae5f0ebc2f8a423b47",
+      "source_sha": "a114cf94d8fbb42bf36c33a9d7cb957c03690636db27c55ca2b2b5e0c7dfc7a8",
+      "indexed": 177,
+      "ast_fallback": 0,
+      "targets": [
+        "sphinx/extension.py"
+      ],
+      "body_symbols": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/config.py",
+          "sphinx/builders/html/__init__.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "body_plain": {
+        "rank": 6,
+        "all3": false,
+        "top5": [
+          "sphinx/application.py",
+          "sphinx/config.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/cmd/quickstart.py",
+          "sphinx/builders/html/__init__.py"
+        ]
+      },
+      "title_symbols": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/extension.py",
+          "sphinx/config.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "title_plain": {
+        "rank": 1,
+        "all3": true,
+        "top5": [
+          "sphinx/extension.py",
+          "sphinx/config.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/application.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      },
+      "fusion": {
+        "rank": 4,
+        "all3": false,
+        "top5": [
+          "sphinx/config.py",
+          "sphinx/application.py",
+          "sphinx/locale/__init__.py",
+          "sphinx/extension.py",
+          "sphinx/cmd/quickstart.py"
+        ]
+      }
+    }
+  ]
+}

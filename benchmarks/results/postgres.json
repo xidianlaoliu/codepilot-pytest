@@ -1,0 +1,16 @@
+{
+  "postgres": "16.2",
+  "pgvector": "0.6.2",
+  "tests": "30 passed in 12.94s",
+  "retrieval": {
+    "rrf-pgvector": {
+      "n": 18,
+      "matched": 18
+    },
+    "rrf": {
+      "n": 18,
+      "matched": 18
+    }
+  },
+  "first_run": "28 passed in 9.91s"
+}
